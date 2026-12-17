@@ -1,9 +1,9 @@
 {
  "version": 1,
- "exported_at": "2026-12-16T15:57:39.132247",
- "data_updated_at": "2026-12-16T15:57:38.735618",
+ "exported_at": "2026-12-17T11:39:05.630508",
+ "data_updated_at": "2026-12-17T11:39:05.398289",
  "refresh_info": {
-  "last_success": "2026-12-16T15:57:38.735618",
+  "last_success": "2026-12-17T11:39:05.398289",
   "contributed": [
    "openfda_drug",
    "openfda_device",
@@ -11,31 +11,31 @@
    "who_outbreaks"
   ],
   "new": {
-   "nodes": 32,
-   "edges": 99,
+   "nodes": 31,
+   "edges": 97,
    "alerts": 12
   },
   "latest_at_source": {
    "openfda_drug": "2025-03-26",
    "openfda_device": "2026-12-09",
    "who_outbreaks": "2026-12-15",
-   "italy": "2026-12-16"
+   "italy": "2026-12-17"
   },
   "counts": {
    "openfda_drug": 40,
    "openfda_device": 40,
    "who_outbreaks": 20,
-   "italy": 40
+   "italy": 30
   },
   "source_errors": {
    "iss_press": "ReadError: "
   },
   "alerts_error": null,
   "alerts_discarded": [],
-  "alerts_attempt": "2026-12-16T15:57:38.735618"
+  "alerts_attempt": "2026-12-17T11:39:05.398289"
  },
  "signals": {
-  "generated_at": "2026-12-16T15:57:27.048749",
+  "generated_at": "2026-12-17T11:38:53.229982",
   "who": [
    {
     "title": "WHO’s Global Public Health Intelligence Activities – 2025",
@@ -202,6 +202,34 @@
   ],
   "italy": [
    {
+    "title": "EMA annuncia il go-live dell’ePI",
+    "date": "2026-12-17",
+    "url": "https://www.aifa.gov.it/-/ema-annuncia-il-go-live-dell-epi",
+    "source": "AIFA – Notizie",
+    "summary": "EMA, HMA e la Commissione europea annunciano congiuntamente l’avvio della presentazione su base volontaria delle informazioni sul prodotto in formato elettronico (ePI) da parte dei titolari dell'AIC di vaccini autorizzati tramite procedura centralizzata."
+   },
+   {
+    "title": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
+    "date": "2026-12-16",
+    "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/16/26A06453/SG",
+    "source": "Gazzetta Ufficiale",
+    "summary": "Revoca, su rinuncia, dell'autorizzazione all'immissione in commercio del medicinale per uso umano «Metocal Vitamina D3». (26A06453)"
+   },
+   {
+    "title": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
+    "date": "2026-12-16",
+    "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/16/26A06454/SG",
+    "source": "Gazzetta Ufficiale",
+    "summary": "Revoca, su rinuncia, dell'autorizzazione all'immissione in commercio del medicinale per uso umano «Labigat» (26A06454)"
+   },
+   {
+    "title": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
+    "date": "2026-12-16",
+    "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/16/26A06455/SG",
+    "source": "Gazzetta Ufficiale",
+    "summary": "Revoca, su rinuncia, dell'autorizzazione all'immissione in commercio del medicinale per uso umano «Fingolimod Pharmathen». (26A06455)"
+   },
+   {
     "title": "Chiusura Registro di monitoraggio TAFINLAR-MEKINIST (mel. avanzato)",
     "date": "2026-12-16",
     "url": "https://www.aifa.gov.it/-/chiusura-registro-di-monitoraggio-tafinlar-mekinist-mel-avanzato",
@@ -251,48 +279,6 @@
     "summary": "Si informano gli utenti dei Registri dei Farmaci sottoposti a Monitoraggio che, a partire dal 16/12/2026 termina il monitoraggio del Registro ADCETRIS per lcinque specifiche indicazioni terapeutiche."
    },
    {
-    "title": "Notifica dei provvedimenti - Ufficio Ispezioni e Autorizzazioni GMP Medicinali",
-    "date": "2026-12-16",
-    "url": "https://www.aifa.gov.it/-/notifica-dei-provvedimenti-ufficio-ispezioni-e-autorizzazioni-gmp-medicinali-127",
-    "source": "AIFA – Notizie",
-    "summary": "Modalità di notifica dei documenti prodotti dall’Ufficio Ispezioni e Autorizzazioni GMP Medicinali (prodotti in formato cartaceo e prodotti in formato elettronico e firmati digitalmente)."
-   },
-   {
-    "title": "AGENZIA ITALIANA DEL FARMACO - DETERMINA 7 dicembre 2026",
-    "date": "2026-12-15",
-    "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26A06493/SG",
-    "source": "Gazzetta Ufficiale",
-    "summary": "Modifica delle condizioni e modalita' di monitoraggio nell'ambito dei registri AIFA del medicinale per uso umano «Adcetris». (Determina n. 63/2026). (26A06493)"
-   },
-   {
-    "title": "AGENZIA ITALIANA DEL FARMACO - DETERMINA 7 dicembre 2026",
-    "date": "2026-12-15",
-    "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26A06494/SG",
-    "source": "Gazzetta Ufficiale",
-    "summary": "Modifica delle condizioni e modalita' di monitoraggio nell'ambito dei registri AIFA del medicinale per uso umano «Giotrif». (Determina n. 64/2026). (26A06494)"
-   },
-   {
-    "title": "AGENZIA ITALIANA DEL FARMACO - DETERMINA 7 dicembre 2026",
-    "date": "2026-12-15",
-    "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26A06495/SG",
-    "source": "Gazzetta Ufficiale",
-    "summary": "Modifica delle condizioni e modalita' di monitoraggio nell'ambito dei registri AIFA del medicinale per uso umano «Imfinzi». (Determina n. 65/2026). (26A06495)"
-   },
-   {
-    "title": "AGENZIA ITALIANA DEL FARMACO - DETERMINA 7 dicembre 2026",
-    "date": "2026-12-15",
-    "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26A06496/SG",
-    "source": "Gazzetta Ufficiale",
-    "summary": "Modifica delle condizioni e modalita' di monitoraggio nell'ambito dei registri AIFA del medicinale per uso umano «Keytruda». (Determina n. 66/2026). (26A06496)"
-   },
-   {
-    "title": "AGENZIA ITALIANA DEL FARMACO - DETERMINA 7 dicembre 2026",
-    "date": "2026-12-15",
-    "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26A06497/SG",
-    "source": "Gazzetta Ufficiale",
-    "summary": "Modifica delle condizioni e modalita' di monitoraggio nell'ambito dei registri AIFA del medicinale per uso umano «Opdivo». (Determina n. 67/2026). (26A06497)"
-   },
-   {
     "title": "HTA, il 14 dicembre a Torino l’ultima tappa degli InfoDay AGENAS: al via una nuova fase per una comunità nazionale di competenze",
     "date": "2026-12-11",
     "url": "https://www.agenas.gov.it/aree-tematiche/comunicazione/primo-piano/2940-programma-nazionale-hta-dispositivi-medici-2026-2028-il-14-dicembre-a-torino-la-quinta-e-ultima-tappa-degli-infoday",
@@ -340,6 +326,20 @@
     "url": "https://www.aifa.gov.it/-/daraxonrasib-il-percorso-per-l-accesso-precoce-ai-sensi-della-legge-648/1996",
     "source": "AIFA – Comunicati stampa",
     "summary": "L’Agenzia Italiana del Farmaco è impegnata nella definizione di un percorso di accesso precoce a daraxonrasib per i pazienti con adenocarcinoma pancreatico metastatico."
+   },
+   {
+    "title": "AGENAS ha presentato i risultati del Programma Nazionale Esiti 2026",
+    "date": "2026-11-26",
+    "url": "https://www.agenas.gov.it/aree-tematiche/comunicazione/primo-piano/2931-2-dicembre-agenas-presenta-i-risultati-del-programma-nazionale-esiti-2026",
+    "source": "AGENAS – Notizie",
+    "summary": "Mercoledì 2 dicembre 2026 al Ministero della Salute, AGENAS ha presentato i risultati dell’edizione 2026 del Programma Nazionale Esiti (PNE), su dati 2025."
+   },
+   {
+    "title": "Monitoraggio AGENAS sul DM 77: presentato l'ottavo Report su Case e Ospedali di Comunità",
+    "date": "2026-11-24",
+    "url": "https://www.agenas.gov.it/aree-tematiche/comunicazione/primo-piano/2936-la-sanit%C3%A0-territoriale%2C-dai-dati-ai-servizi-presente-e-futuro-di-case-e-ospedali-della-comunit%C3%A0",
+    "source": "AGENAS – Notizie",
+    "summary": "È stato presentato al Ministero della Salute l'ottavo Report AGENAS sullo stato di attuazione del DM 77/2022, aggiornato al 30 giugno 2026, nel corso dell'evento «La sanità territoriale, dai dati ai servizi: presente e futuro di Case e Ospedali della Comunità»."
    }
   ]
  },
@@ -413,8 +413,8 @@
   "2026-DON635",
   "2026-DON632",
   "2026-DON631",
-  "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26A06449/SG",
-  "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26A06450/SG"
+  "https://www.gazzettaufficiale.it/eli/id/2026/12/16/26A06453/SG",
+  "https://www.gazzettaufficiale.it/eli/id/2026/12/16/26A06454/SG"
  ],
  "nodes": [
   {
@@ -426,7 +426,7 @@
    "description": "Azienda farmaceutica con recall in Italia/UE. Prodotto: Dr. Berne's Organic Castor Oil Eye Drops, Net WT 30 mL/1 fl oz bottle, Distributed by: Dr. Berne's Whole Health Products",
    "risk_score": 42,
    "created_at": "2026-10-06T06:32:01.597560",
-   "updated_at": "2026-12-16T15:57:05.625227",
+   "updated_at": "2026-12-17T11:38:34.031957",
    "risk_basis": "Richiamo FDA D-0037-2024 di classe I del 11/10/2023"
   },
   {
@@ -438,7 +438,7 @@
    "description": "Azienda farmaceutica con recall in Italia/UE. Prodotto: Vy&Tea (Vietnamese Labeling with a green leaf and a bird underneath) 15/KLT 45.0G (15 tea sachets per box), Manufactured",
    "risk_score": 42,
    "created_at": "2026-10-06T06:32:01.597560",
-   "updated_at": "2026-12-16T15:57:05.625227",
+   "updated_at": "2026-12-17T11:38:34.031957",
    "risk_basis": "Richiamo FDA D-0749-2021 di classe I del 11/08/2021"
   },
   {
@@ -510,7 +510,7 @@
    "description": "Azienda farmaceutica con recall in Italia/UE. Prodotto: Neupogen (filgrastim) For Injection, 300mcg/1 mL, 1 mL Single Dose Vials, Rx Only, For Subcutaneous or Intravenous Use O",
    "risk_score": 28,
    "created_at": "2026-10-06T06:32:01.597560",
-   "updated_at": "2026-12-16T15:57:05.625227",
+   "updated_at": "2026-12-17T11:38:34.031957",
    "risk_basis": "Richiamo FDA D-0285-2025 di classe II del 26/03/2025"
   },
   {
@@ -522,7 +522,7 @@
    "description": "Azienda farmaceutica con recall in Italia/UE. Prodotto: Humanrace Suncare, Ozone Face Protection Daily Moisturizer, Broad Spectrum Sunscreen SPF 30, packaged as a 53mL (1.8 fl ",
    "risk_score": 28,
    "created_at": "2026-10-06T06:32:01.597560",
-   "updated_at": "2026-12-16T15:57:05.625227",
+   "updated_at": "2026-12-17T11:38:34.031957",
    "risk_basis": "Richiamo FDA D-1175-2023 di classe II del 27/09/2023"
   },
   {
@@ -534,7 +534,7 @@
    "description": "Azienda farmaceutica con recall in Italia/UE. Prodotto: Edema Off, Distributed by Herbal Doctor Remedies Alhambra, CA 91801-7081 USA, 1(800) 600-0808",
    "risk_score": 28,
    "created_at": "2026-10-06T06:32:01.597560",
-   "updated_at": "2026-12-16T15:57:05.625227",
+   "updated_at": "2026-12-17T11:38:34.031957",
    "risk_basis": "Richiamo FDA D-1122-2020 di classe II del 15/04/2020"
   },
   {
@@ -585,7 +585,7 @@
    "description": "Azienda dispositivi medici con recall in Italia/UE. Prodotto: EPIQ Ultrasound Systems, REF: 795200, 795201, 795204, 795205, 795206, 795231, 795232, 795234, 795236, 795237, 795239, 79",
    "risk_score": 55,
    "created_at": "2026-10-06T06:32:01.598135",
-   "updated_at": "2026-12-16T15:57:05.744991",
+   "updated_at": "2026-12-17T11:38:34.222993",
    "risk_basis": "Richiamo FDA Z-3249-2026 di classe II del 30/09/2026"
   },
   {
@@ -621,7 +621,7 @@
    "description": "Azienda dispositivi medici con recall in Italia/UE. Prodotto: ROTAFLOW Centrifugal Pump System;  RotaFlow English EU-Plug ICU;  Model Number: 701051696;  Software Version: 1.4 (RotaF",
    "risk_score": 55,
    "created_at": "2026-10-06T06:32:01.598135",
-   "updated_at": "2026-12-16T15:57:05.744991",
+   "updated_at": "2026-12-17T11:38:34.222993",
    "risk_basis": "Richiamo FDA Z-3144-2026 di classe II del 23/09/2026"
   },
   {
@@ -699,7 +699,7 @@
    "description": "Azienda farmaceutica con recall in Italia/UE. Prodotto: Cystaran (cysteamine ophthalmic solution) 0.44%, For Ophthalmic Use Only, 15 mL bottle, Sterile, Rx Only,  Manufactured ",
    "risk_score": 12,
    "created_at": "2026-10-06T06:32:01.597560",
-   "updated_at": "2026-12-16T15:57:05.625227",
+   "updated_at": "2026-12-17T11:38:34.031957",
    "risk_basis": "Richiamo FDA D-0034-2021 di classe III del 21/10/2020"
   },
   {
@@ -741,10 +741,10 @@
    "type": "RegulatorAgency",
    "domain": "health",
    "region": "IT",
-   "description": "Agenzia nazionale italiana responsabile della regolazione e autorizzazione dei medicinali per uso umano.",
+   "description": "Autorità nazionale italiana competente per autorizzazione e farmacovigilanza su medicinali.",
    "risk_score": 15,
    "created_at": "2026-10-06T06:32:00.960345",
-   "updated_at": "2026-12-16T15:57:26.718981",
+   "updated_at": "2026-12-17T11:38:52.875609",
    "risk_basis": "Stima dell'AI dalle fonti italiane",
    "full_name": "Agenzia Italiana del Farmaco",
    "website": "https://www.aifa.gov.it/",
@@ -827,7 +827,7 @@
    "description": "Organizzazione mondiale della sanità, monitora minacce sanitarie globali e coordina risposte epidemiologiche internazionali.",
    "risk_score": 75,
    "created_at": "2026-10-08T21:00:11.980138",
-   "updated_at": "2026-12-16T15:57:22.123666",
+   "updated_at": "2026-12-17T11:38:49.996762",
    "risk_basis": "Stima dell'AI dalle notizie OMS",
    "aliases": [
     "Organizzazione Mondiale della Sanità",
@@ -848,13 +848,12 @@
    "description": "Autorità sanitaria della Repubblica Democratica del Congo responsabile della gestione dell'epidemia di Ebola Bundibugyo",
    "risk_score": 98,
    "created_at": "2026-10-08T21:00:11.980138",
-   "updated_at": "2026-12-16T15:57:22.123666",
+   "updated_at": "2026-11-21T13:27:12.512537",
    "risk_basis": "Stima dell'AI dalle notizie OMS",
    "aliases": [
     "Democratic Republic of the Congo",
     "Democratic Republic of the Congo - Health Authority",
     "Democratic Republic of the Congo - Health System",
-    "Democratic Republic of the Congo Health System",
     "Healthcare System - Democratic Republic of the Congo"
    ],
    "risk_assigned_at": "2026-10-13T12:40:59.208959"
@@ -922,7 +921,7 @@
    "description": "Focolaio epidemico di Ebola causato da virus Bundibugyo nella Repubblica Democratica del Congo con 5794 casi confermati e 2786 decessi (CFR 48.1%) a partire dal 26 agosto 2026, diffuso in 60 zone sanitarie e 6 province",
    "risk_score": 100,
    "created_at": "2026-10-08T21:00:11.980138",
-   "updated_at": "2026-12-16T15:57:22.123666",
+   "updated_at": "2026-12-17T11:38:49.996762",
    "risk_basis": "Stima dell'AI dalle notizie OMS",
    "aliases": [
     "Bundibugyo Virus Disease Outbreak",
@@ -931,14 +930,14 @@
     "Bundibugyo Virus Outbreak - DRC 2026",
     "Bundibugyo Virus Outbreak DRC",
     "Bundibugyo virus disease",
-    "Ebola Bundibugyo Outbreak 2026",
     "Ebola Bundibugyo Virus",
     "Epidemia Bundibugyo - Repubblica Democratica del Congo",
     "Epidemia Ebola - RDC 2026",
     "Epidemia Ebola Bundibugyo - RDC",
     "Epidemia Ebola RDC 2026",
     "Epidemia Ebola virus Bundibugyo - RDC",
-    "Focolaio Ebola Virus Bundibugyo"
+    "Focolaio Ebola Virus Bundibugyo",
+    "Virus Bundibugyo (Ebola)"
    ],
    "disease": "ebola",
    "risk_assigned_at": "2026-10-09T21:40:00.561103"
@@ -950,16 +949,18 @@
    "domain": "health",
    "region": "Repubblica Democratica del Congo",
    "description": "Autorità sanitaria nazionale della Repubblica Democratica del Congo responsabile della risposta all'epidemia di Ebola",
-   "risk_score": 90,
+   "risk_score": 95,
    "created_at": "2026-10-08T21:00:11.980138",
-   "updated_at": "2026-10-23T18:31:18.057559",
+   "updated_at": "2026-12-17T11:38:49.996762",
    "risk_basis": "Stima dell'AI dalle notizie OMS",
    "aliases": [
     "Ministero della Salute - Repubblica Democratica del Congo",
     "Ministero della Salute Repubblica Democratica del Congo",
     "Ministry of Health - Democratic Republic of the Congo"
    ],
-   "risk_assigned_at": "2026-10-11T11:23:25.167923"
+   "risk_assigned_at": "2026-12-17T11:38:49.996740",
+   "risk_doc": "2026-DON632",
+   "risk_doc_date": "2026-12-04"
   },
   {
    "id": "who_emergency_committee",
@@ -1007,16 +1008,17 @@
    "type": "RegionalAuthority",
    "domain": "health",
    "region": "Repubblica Democratica del Congo",
-   "description": "Provincia della RDC colpita dall'epidemia, con focolai in zone sanitarie di Biena, Manguredjipa e Mutwanga",
+   "description": "Area geografica della RDC con elevata trasmissione virale e tassi di mortalità superiori alla media nazionale.",
    "risk_score": 98,
    "created_at": "2026-10-08T21:00:11.980138",
-   "updated_at": "2026-12-16T15:57:22.123666",
+   "updated_at": "2026-12-17T11:38:49.996762",
    "risk_basis": "Stima dell'AI dalle notizie OMS",
    "aliases": [
     "Nord Kivu Province",
     "North Kivu Health Zone",
     "North Kivu Province",
-    "Provincia North Kivu"
+    "Provincia North Kivu",
+    "Provincia di Nord Kivu"
    ],
    "risk_assigned_at": "2026-10-09T11:52:49.302078"
   },
@@ -1049,13 +1051,14 @@
    "description": "Provincia della Repubblica Democratica del Congo con focolaio epidemico attivo di Ebola Bundibugyo",
    "risk_score": 98,
    "created_at": "2026-10-08T21:00:11.980138",
-   "updated_at": "2026-12-16T15:57:22.123666",
+   "updated_at": "2026-12-17T11:38:49.996762",
    "risk_basis": "Stima dell'AI dalle notizie OMS",
    "aliases": [
     "Ituri",
     "Ituri Health Zone",
     "Ituri Province",
-    "Provincia Ituri"
+    "Provincia Ituri",
+    "Provincia di Ituri"
    ],
    "risk_assigned_at": "2026-10-09T21:40:00.561103"
   },
@@ -1126,7 +1129,7 @@
    "description": "Agenzia europea di prevenzione e controllo malattie che monitora rischi epidemiologici transfrontalieri.",
    "risk_score": 65,
    "created_at": "2026-10-08T21:00:11.980138",
-   "updated_at": "2026-11-12T13:45:18.872422",
+   "updated_at": "2026-12-17T11:38:49.996762",
    "risk_basis": "Stima dell'AI dalle notizie OMS",
    "aliases": [
     "Centro europeo per la prevenzione e il controllo delle malattie",
@@ -1443,7 +1446,7 @@
    "description": "Azienda dispositivi medici con recall in Italia/UE. Prodotto: Atellica CH Total Protein_2 (TP_2);  Siemens Material Number (SMN): 1. 11645755 (3700 tests), 2. 11537228 (7400 tests);",
    "risk_score": 55,
    "created_at": "2026-10-13T12:40:15.296927",
-   "updated_at": "2026-12-16T15:57:05.744991",
+   "updated_at": "2026-12-17T11:38:34.222993",
    "risk_basis": "Richiamo FDA Z-3335-2026 di classe II del 07/10/2026"
   },
   {
@@ -2152,7 +2155,7 @@
    "description": "376 casi confermati di Dengue, 76 autoctoni, 5 focolai di trasmissione locale identificati",
    "risk_score": 75,
    "created_at": "2026-10-18T19:24:58.559516",
-   "updated_at": "2026-12-16T15:57:22.123666",
+   "updated_at": "2026-12-17T11:38:49.996762",
    "risk_basis": "Stima dell'AI dalle notizie OMS",
    "aliases": [
     "Dengue Virus",
@@ -2161,7 +2164,7 @@
     "Focolaio Dengue 2026"
    ],
    "disease": "dengue",
-   "risk_assigned_at": "2026-12-16T15:57:22.123644",
+   "risk_assigned_at": "2026-12-17T11:38:49.996740",
    "risk_doc": "2026-DON631",
    "risk_doc_date": "2026-12-03"
   },
@@ -2171,10 +2174,10 @@
    "type": "EpidemicEvent",
    "domain": "health",
    "region": "IT",
-   "description": "Malattia arbovirale emergente con trasmissione aumentata in diverse aree geografiche",
+   "description": "Malattia arbovirale in espansione geografica con trasmissione confermata in aree precedentemente non colpite.",
    "risk_score": 75,
    "created_at": "2026-10-18T19:24:58.559516",
-   "updated_at": "2026-12-16T15:57:22.123666",
+   "updated_at": "2026-12-17T11:38:49.996762",
    "risk_basis": "Stima dell'AI dalle notizie OMS",
    "aliases": [
     "Chikungunya Virus",
@@ -2598,7 +2601,7 @@
    "description": "Azienda dispositivi medici con recall in Italia/UE. Prodotto: MicroScan LabPro V5.0 Maintenance Update 1 W/ Panel Update 09 DVD Kit (MR):    Catalog Number C82964 LabPro V5.0 Mainten",
    "risk_score": 55,
    "created_at": "2026-10-31T10:54:31.124117",
-   "updated_at": "2026-12-16T15:57:05.744991",
+   "updated_at": "2026-12-17T11:38:34.222993",
    "risk_basis": "Richiamo FDA Z-0160-2027 di classe II del 21/10/2026",
    "aliases": [
     "Beckman Coulter Inc."
@@ -3255,10 +3258,10 @@
    "type": "RegulatorAgency",
    "domain": "health",
    "region": "Africa",
-   "description": "Regione WHO con numero elevato di eventi acuti di sanità pubblica segnalati nel 2025.",
+   "description": "Ufficio regionale WHO per il continente africano",
    "risk_score": 72,
    "created_at": "2026-11-06T12:55:08.669866",
-   "updated_at": "2026-12-16T15:57:22.123666",
+   "updated_at": "2026-11-06T12:55:08.669866",
    "risk_basis": "Stima dell'AI dalle notizie OMS",
    "risk_doc": "2026-DON624",
    "risk_doc_date": "2026-11-06",
@@ -3649,7 +3652,7 @@
    "description": "Azienda dispositivi medici con recall in Italia/UE. Prodotto: Philips Azurion systems. Containing the below descriptions and corresponding Model Numbers.     1. Azurion 3 M12, Model ",
    "risk_score": 55,
    "created_at": "2026-11-10T13:27:24.020926",
-   "updated_at": "2026-12-16T15:57:05.744991",
+   "updated_at": "2026-12-17T11:38:34.222993",
    "risk_basis": "Richiamo FDA Z-0294-2027 di classe II del 04/11/2026"
   },
   {
@@ -4419,8 +4422,8 @@
    "region": "United States",
    "description": "Azienda dispositivi medici con recall in Italia/UE. Prodotto: ButterflyBVM Single-Use Bag-Valve-Mask Resuscitator     (Correction-continued use with Pre-Use Test)    ButterflyBVM, RE",
    "risk_score": 85,
-   "created_at": "2026-12-16T15:57:05.744991",
-   "updated_at": "2026-12-16T15:57:05.744991",
+   "created_at": "2026-12-17T11:38:34.222993",
+   "updated_at": "2026-12-17T11:38:34.222993",
    "risk_basis": "Richiamo FDA Z-0529-2027 di classe I del 09/12/2026"
   },
   {
@@ -4431,8 +4434,8 @@
    "region": "United States",
    "description": "Azienda dispositivi medici con recall in Italia/UE. Prodotto: Cardiosave Rescue IABP. Product Code: 0998-00-0800-83.",
    "risk_score": 85,
-   "created_at": "2026-12-16T15:57:05.744991",
-   "updated_at": "2026-12-16T15:57:05.744991",
+   "created_at": "2026-12-17T11:38:34.222993",
+   "updated_at": "2026-12-17T11:38:34.222993",
    "risk_basis": "Richiamo FDA Z-0497-2027 di classe I del 09/12/2026"
   },
   {
@@ -4443,8 +4446,8 @@
    "region": "Ireland",
    "description": "Azienda dispositivi medici con recall in Italia/UE. Prodotto: Aerogen CNTS 60 mL Syringe Pouched - Pack of 5   Nebulizer (Direct Patient Interface)    Model No. AG-AS3085",
    "risk_score": 55,
-   "created_at": "2026-12-16T15:57:05.744991",
-   "updated_at": "2026-12-16T15:57:05.744991",
+   "created_at": "2026-12-17T11:38:34.222993",
+   "updated_at": "2026-12-17T11:38:34.222993",
    "risk_basis": "Richiamo FDA Z-0593-2027 di classe II del 09/12/2026"
   },
   {
@@ -4455,8 +4458,8 @@
    "region": "United States",
    "description": "Azienda dispositivi medici con recall in Italia/UE. Prodotto: Beaver Mini-Blade  REF: BEAVER6900",
    "risk_score": 55,
-   "created_at": "2026-12-16T15:57:05.744991",
-   "updated_at": "2026-12-16T15:57:05.744991",
+   "created_at": "2026-12-17T11:38:34.222993",
+   "updated_at": "2026-12-17T11:38:34.222993",
    "risk_basis": "Richiamo FDA Z-0588-2027 di classe II del 09/12/2026"
   },
   {
@@ -4467,8 +4470,8 @@
    "region": "Singapore",
    "description": "Azienda dispositivi medici con recall in Italia/UE. Prodotto: Generic Name: Artisan Link Pro Special Staining System  Generic Name: Artisan Link Pro  Model/Catalog Number: AR31030  S",
    "risk_score": 55,
-   "created_at": "2026-12-16T15:57:05.744991",
-   "updated_at": "2026-12-16T15:57:05.744991",
+   "created_at": "2026-12-17T11:38:34.222993",
+   "updated_at": "2026-12-17T11:38:34.222993",
    "risk_basis": "Richiamo FDA Z-0563-2027 di classe II del 09/12/2026"
   },
   {
@@ -4479,8 +4482,8 @@
    "region": "Canada",
    "description": "Azienda dispositivi medici con recall in Italia/UE. Prodotto: Ambra PACS (InteleShare)  System, Image Processing, Radiological",
    "risk_score": 55,
-   "created_at": "2026-12-16T15:57:05.744991",
-   "updated_at": "2026-12-16T15:57:05.744991",
+   "created_at": "2026-12-17T11:38:34.222993",
+   "updated_at": "2026-12-17T11:38:34.222993",
    "risk_basis": "Richiamo FDA Z-0527-2027 di classe II del 02/12/2026"
   },
   {
@@ -4491,8 +4494,8 @@
    "region": "United States",
    "description": "Azienda dispositivi medici con recall in Italia/UE. Prodotto: Lingo Biosensor App  Model/Catalog Number: 78783-01 UDI-DI code:  00357599849009 Software versions: Versions 1.6.0 throu",
    "risk_score": 85,
-   "created_at": "2026-12-16T15:57:05.744991",
-   "updated_at": "2026-12-16T15:57:05.744991",
+   "created_at": "2026-12-17T11:38:34.222993",
+   "updated_at": "2026-12-17T11:38:34.222993",
    "risk_basis": "Richiamo FDA Z-0537-2027 di classe I del 02/12/2026"
   },
   {
@@ -4503,8 +4506,8 @@
    "region": "Switzerland",
    "description": "Azienda dispositivi medici con recall in Italia/UE. Prodotto: FlexLab X;  Model/Version: FXX;  Component (Description): 1. MEE0074 (Power Cable End Plug at the Automation Track Head,",
    "risk_score": 55,
-   "created_at": "2026-12-16T15:57:05.744991",
-   "updated_at": "2026-12-16T15:57:05.744991",
+   "created_at": "2026-12-17T11:38:34.222993",
+   "updated_at": "2026-12-17T11:38:34.222993",
    "risk_basis": "Richiamo FDA Z-0550-2027 di classe II del 02/12/2026"
   },
   {
@@ -4515,8 +4518,8 @@
    "region": "United States",
    "description": "Azienda dispositivi medici con recall in Italia/UE. Prodotto: Generic Name: ESENTA  Generic Name: Stomahesive Paste  Model/Catalog Number: 183910  Software Version: N/A  Product Desc",
    "risk_score": 55,
-   "created_at": "2026-12-16T15:57:05.744991",
-   "updated_at": "2026-12-16T15:57:05.744991",
+   "created_at": "2026-12-17T11:38:34.222993",
+   "updated_at": "2026-12-17T11:38:34.222993",
    "risk_basis": "Richiamo FDA Z-0553-2027 di classe II del 02/12/2026"
   },
   {
@@ -4527,8 +4530,8 @@
    "region": "United States",
    "description": "Azienda dispositivi medici con recall in Italia/UE. Prodotto: i-STAT hs-TnI cartridge;  List Number: 09P81-25;",
    "risk_score": 55,
-   "created_at": "2026-12-16T15:57:05.744991",
-   "updated_at": "2026-12-16T15:57:05.744991",
+   "created_at": "2026-12-17T11:38:34.222993",
+   "updated_at": "2026-12-17T11:38:34.222993",
    "risk_basis": "Richiamo FDA Z-0504-2027 di classe II del 02/12/2026"
   },
   {
@@ -4539,8 +4542,8 @@
    "region": "Germany",
    "description": "Azienda dispositivi medici con recall in Italia/UE. Prodotto: Endo-Model, Centralizer, Cemented, UHMWPE, Â¿12 mm;  Item Number: 15-2975/12;",
    "risk_score": 55,
-   "created_at": "2026-12-16T15:57:05.744991",
-   "updated_at": "2026-12-16T15:57:05.744991",
+   "created_at": "2026-12-17T11:38:34.222993",
+   "updated_at": "2026-12-17T11:38:34.222993",
    "risk_basis": "Richiamo FDA Z-0535-2027 di classe II del 02/12/2026"
   },
   {
@@ -4551,8 +4554,8 @@
    "region": "United States",
    "description": "Azienda dispositivi medici con recall in Italia/UE. Prodotto: SIGNA Artist    SIGNA Artist Evo",
    "risk_score": 55,
-   "created_at": "2026-12-16T15:57:05.744991",
-   "updated_at": "2026-12-16T15:57:05.744991",
+   "created_at": "2026-12-17T11:38:34.222993",
+   "updated_at": "2026-12-17T11:38:34.222993",
    "risk_basis": "Richiamo FDA Z-0448-2027 di classe II del 25/11/2026"
   },
   {
@@ -4563,8 +4566,8 @@
    "region": "United States",
    "description": "Azienda dispositivi medici con recall in Italia/UE. Prodotto: ACUSON Orgin ICE Ultrasound Imaging System  REF: 11669400",
    "risk_score": 55,
-   "created_at": "2026-12-16T15:57:05.744991",
-   "updated_at": "2026-12-16T15:57:05.744991",
+   "created_at": "2026-12-17T11:38:34.222993",
+   "updated_at": "2026-12-17T11:38:34.222993",
    "risk_basis": "Richiamo FDA Z-0393-2027 di classe II del 18/11/2026"
   },
   {
@@ -4575,8 +4578,8 @@
    "region": "United States",
    "description": "Azienda dispositivi medici con recall in Italia/UE. Prodotto: OCS Liver System for organ transport   OCS Solution Delivery Cassettes   Model/Catalog Number: 1467     Product Descript",
    "risk_score": 55,
-   "created_at": "2026-12-16T15:57:05.744991",
-   "updated_at": "2026-12-16T15:57:05.744991",
+   "created_at": "2026-12-17T11:38:34.222993",
+   "updated_at": "2026-12-17T11:38:34.222993",
    "risk_basis": "Richiamo FDA Z-0391-2027 di classe II del 18/11/2026"
   },
   {
@@ -4585,269 +4588,254 @@
    "type": "RegulatorAgency",
    "domain": "health",
    "region": null,
-   "description": "Quadro normativo internazionale per la segnalazione di eventi di sanità pubblica e gestione minacce sanitarie transnazionali.",
-   "risk_score": 0,
-   "created_at": "2026-12-16T15:57:22.123666",
-   "updated_at": "2026-12-16T15:57:22.123666",
+   "description": "Quadro normativo internazionale per la segnalazione e gestione eventi sanitari pubblici acuti.",
+   "risk_score": 10,
+   "created_at": "2026-12-17T11:38:49.996762",
+   "updated_at": "2026-12-17T11:38:49.996762",
    "risk_basis": "Stima dell'AI dalle notizie OMS",
    "risk_doc": "2026-DON635",
    "risk_doc_date": "2026-12-15",
-   "risk_assigned_at": "2026-12-16T15:57:22.123644"
+   "risk_assigned_at": "2026-12-17T11:38:49.996740"
   },
   {
    "id": "avian_flu_h5n1",
    "label": "Avian Influenza A(H5N1)",
-   "type": "Person",
+   "type": "RegulatorAgency",
    "domain": "health",
    "region": null,
-   "description": "Patogeno infettivo emergente segnalato a WHO nel 2025 come minaccia sanitaria globale significativa.",
+   "description": "Minaccia sanitaria emergente con potenziale pandémico segnalata a WHO nel 2025.",
    "risk_score": 85,
-   "created_at": "2026-12-16T15:57:22.123666",
-   "updated_at": "2026-12-16T15:57:22.123666",
+   "created_at": "2026-12-17T11:38:49.996762",
+   "updated_at": "2026-12-17T11:38:49.996762",
    "risk_basis": "Stima dell'AI dalle notizie OMS",
    "risk_doc": "2026-DON635",
    "risk_doc_date": "2026-12-15",
-   "risk_assigned_at": "2026-12-16T15:57:22.123644"
+   "risk_assigned_at": "2026-12-17T11:38:49.996740"
   },
   {
-   "id": "mpox_2025",
+   "id": "mpox",
    "label": "Mpox",
-   "type": "Person",
+   "type": "RegulatorAgency",
    "domain": "health",
    "region": null,
-   "description": "Malattia infettiva emergente segnalata nel 2025 tra i principali eventi di sanità pubblica globale.",
+   "description": "Malattia infettiva emergente segnalata globalmente nel 2025.",
    "risk_score": 75,
-   "created_at": "2026-12-16T15:57:22.123666",
-   "updated_at": "2026-12-16T15:57:22.123666",
+   "created_at": "2026-12-17T11:38:49.996762",
+   "updated_at": "2026-12-17T11:38:49.996762",
    "risk_basis": "Stima dell'AI dalle notizie OMS",
    "risk_doc": "2026-DON635",
    "risk_doc_date": "2026-12-15",
-   "risk_assigned_at": "2026-12-16T15:57:22.123644"
+   "risk_assigned_at": "2026-12-17T11:38:49.996740"
   },
   {
    "id": "mers_cov_2",
    "label": "MERS-CoV",
-   "type": "Person",
+   "type": "RegulatorAgency",
    "domain": "health",
    "region": null,
-   "description": "Coronavirus respiratorio del Medio Oriente, patogeno emergente segnalato tra gli eventi critici 2025.",
-   "risk_score": 70,
-   "created_at": "2026-12-16T15:57:22.123666",
-   "updated_at": "2026-12-16T15:57:22.123666",
+   "description": "Coronavirus respiratorio del Medio Oriente segnalato come minaccia sanitaria acuta nel 2025.",
+   "risk_score": 72,
+   "created_at": "2026-12-17T11:38:49.996762",
+   "updated_at": "2026-12-17T11:38:49.996762",
    "risk_basis": "Stima dell'AI dalle notizie OMS",
    "risk_doc": "2026-DON635",
    "risk_doc_date": "2026-12-15",
-   "risk_assigned_at": "2026-12-16T15:57:22.123644"
+   "risk_assigned_at": "2026-12-17T11:38:49.996740"
   },
   {
    "id": "sudan_virus",
    "label": "Sudan Virus Disease",
-   "type": "Person",
+   "type": "RegulatorAgency",
    "domain": "health",
    "region": null,
-   "description": "Malattia virale emorragica emergente segnalata a WHO come evento acuto di sanità pubblica.",
-   "risk_score": 80,
-   "created_at": "2026-12-16T15:57:22.123666",
-   "updated_at": "2026-12-16T15:57:22.123666",
+   "description": "Malattia virale emorragica segnalata a WHO nel 2025.",
+   "risk_score": 78,
+   "created_at": "2026-12-17T11:38:49.996762",
+   "updated_at": "2026-12-17T11:38:49.996762",
    "risk_basis": "Stima dell'AI dalle notizie OMS",
    "risk_doc": "2026-DON635",
    "risk_doc_date": "2026-12-15",
-   "risk_assigned_at": "2026-12-16T15:57:22.123644"
+   "risk_assigned_at": "2026-12-17T11:38:49.996740"
   },
   {
    "id": "glews_platform",
    "label": "GLEWS+ Platform",
-   "type": "ResearchInstitute",
+   "type": "RegulatorAgency",
    "domain": "health",
    "region": null,
-   "description": "Sistema globale di allarme precoce per minacce sanitarie all'interfaccia umano-animale-ecosistema.",
-   "risk_score": 0,
-   "created_at": "2026-12-16T15:57:22.123666",
-   "updated_at": "2026-12-16T15:57:22.123666",
+   "description": "Sistema globale di allerta precoce per minacce sanitarie all'interfaccia umano-animale-ecosistema.",
+   "risk_score": 20,
+   "created_at": "2026-12-17T11:38:49.996762",
+   "updated_at": "2026-12-17T11:38:49.996762",
    "risk_basis": "Stima dell'AI dalle notizie OMS",
    "risk_doc": "2026-DON635",
    "risk_doc_date": "2026-12-15",
-   "risk_assigned_at": "2026-12-16T15:57:22.123644"
+   "risk_assigned_at": "2026-12-17T11:38:49.996740"
   },
   {
-   "id": "americas_region_who",
-   "label": "WHO Region of Americas",
+   "id": "african_region",
+   "label": "African Region WHO",
    "type": "RegionalAuthority",
    "domain": "health",
    "region": null,
-   "description": "Regione WHO con elevato numero di eventi infettivi segnalati nel 2025.",
-   "risk_score": 60,
-   "created_at": "2026-12-16T15:57:22.123666",
-   "updated_at": "2026-12-16T15:57:22.123666",
+   "description": "Regione africana con numero più alto di eventi sanitari pubblici segnalati nel 2025.",
+   "risk_score": 82,
+   "created_at": "2026-12-17T11:38:49.996762",
+   "updated_at": "2026-12-17T11:38:49.996762",
    "risk_basis": "Stima dell'AI dalle notizie OMS",
    "risk_doc": "2026-DON635",
    "risk_doc_date": "2026-12-15",
-   "risk_assigned_at": "2026-12-16T15:57:22.123644"
+   "risk_assigned_at": "2026-12-17T11:38:49.996740"
   },
   {
-   "id": "western_pacific_who",
-   "label": "WHO Western Pacific Region",
+   "id": "western_pacific",
+   "label": "Western Pacific Region WHO",
    "type": "RegionalAuthority",
    "domain": "health",
    "region": null,
-   "description": "Regione WHO con numero significativo di eventi acuti di sanità pubblica nel 2025.",
-   "risk_score": 65,
-   "created_at": "2026-12-16T15:57:22.123666",
-   "updated_at": "2026-12-16T15:57:22.123666",
+   "description": "Regione del Pacifico occidentale con elevato numero di eventi sanitari pubblici segnalati.",
+   "risk_score": 78,
+   "created_at": "2026-12-17T11:38:49.996762",
+   "updated_at": "2026-12-17T11:38:49.996762",
    "risk_basis": "Stima dell'AI dalle notizie OMS",
    "risk_doc": "2026-DON635",
    "risk_doc_date": "2026-12-15",
-   "risk_assigned_at": "2026-12-16T15:57:22.123644"
+   "risk_assigned_at": "2026-12-17T11:38:49.996740"
   },
   {
-   "id": "drc_surveillance_system",
-   "label": "DRC Surveillance and Response Operations",
+   "id": "americas_region",
+   "label": "Region of the Americas WHO",
    "type": "RegionalAuthority",
    "domain": "health",
    "region": null,
-   "description": "Operazioni di sorveglianza e risposta compromesse da insicurezza, scarsità risorse e connettività limitata",
-   "risk_score": 92,
-   "created_at": "2026-12-16T15:57:22.123666",
-   "updated_at": "2026-12-16T15:57:22.123666",
+   "description": "Regione americana con alto numero di eventi sanitari pubblici segnalati nel 2025.",
+   "risk_score": 75,
+   "created_at": "2026-12-17T11:38:49.996762",
+   "updated_at": "2026-12-17T11:38:49.996762",
    "risk_basis": "Stima dell'AI dalle notizie OMS",
-   "risk_doc": "2026-DON632",
-   "risk_doc_date": "2026-12-04",
-   "risk_assigned_at": "2026-12-16T15:57:22.123644"
+   "risk_doc": "2026-DON635",
+   "risk_doc_date": "2026-12-15",
+   "risk_assigned_at": "2026-12-17T11:38:49.996740"
   },
   {
-   "id": "health_zones_affected",
-   "label": "69 Health Zones DRC",
+   "id": "zone_sanitarie_rdc",
+   "label": "Zone sanitarie RDC",
    "type": "HospitalNetwork",
    "domain": "health",
    "region": null,
-   "description": "Zone sanitarie colpite da trasmissione attiva del virus Ebola in 8 province della DRC",
-   "risk_score": 96,
-   "created_at": "2026-12-16T15:57:22.123666",
-   "updated_at": "2026-12-16T15:57:22.123666",
+   "description": "Infrastruttura sanitaria coinvolta nella risposta a 69 zone sanitarie con trasmissione attiva.",
+   "risk_score": 88,
+   "created_at": "2026-12-17T11:38:49.996762",
+   "updated_at": "2026-12-17T11:38:49.996762",
    "risk_basis": "Stima dell'AI dalle notizie OMS",
    "risk_doc": "2026-DON632",
    "risk_doc_date": "2026-12-04",
-   "risk_assigned_at": "2026-12-16T15:57:22.123644"
+   "risk_assigned_at": "2026-12-17T11:38:49.996740"
   },
   {
-   "id": "zika_virus",
+   "id": "un_security_council",
+   "label": "Insicurezza in zone outbreak",
+   "type": "RegulatorAgency",
+   "domain": "health",
+   "region": null,
+   "description": "Contesto di insicurezza e violenza che compromette operazioni di sorveglianza e risposta sanitaria.",
+   "risk_score": 96,
+   "created_at": "2026-12-17T11:38:49.996762",
+   "updated_at": "2026-12-17T11:38:49.996762",
+   "risk_basis": "Stima dell'AI dalle notizie OMS",
+   "risk_doc": "2026-DON632",
+   "risk_doc_date": "2026-12-04",
+   "risk_assigned_at": "2026-12-17T11:38:49.996740"
+  },
+  {
+   "id": "zika_outbreak",
    "label": "Zika Virus",
    "type": "ResearchInstitute",
    "domain": "health",
-   "region": "Global",
-   "description": "Malattia arbovirale in espansione geografica con rischio pubblico moderato valutato",
+   "region": null,
+   "description": "Patogeno emergente con minaccia crescente di trasmissione globale tramite vettori Aedes.",
    "risk_score": 65,
-   "created_at": "2026-12-16T15:57:22.123666",
-   "updated_at": "2026-12-16T15:57:22.123666",
+   "created_at": "2026-12-17T11:38:49.996762",
+   "updated_at": "2026-12-17T11:38:49.996762",
    "risk_basis": "Stima dell'AI dalle notizie OMS",
    "risk_doc": "2026-DON631",
    "risk_doc_date": "2026-12-03",
-   "risk_assigned_at": "2026-12-16T15:57:22.123644"
+   "risk_assigned_at": "2026-12-17T11:38:49.996740"
   },
   {
-   "id": "aedes_mosquito",
+   "id": "aedes_vector",
    "label": "Aedes Mosquito Vectors",
    "type": "ResearchInstitute",
    "domain": "health",
-   "region": "Global",
-   "description": "Vettori competenti con distribuzione estesa favorevole alla trasmissione arbovirale",
+   "region": null,
+   "description": "Zanzare competenti con distribuzione geografica espansa favorevole alla trasmissione arbovirale.",
    "risk_score": 72,
-   "created_at": "2026-12-16T15:57:22.123666",
-   "updated_at": "2026-12-16T15:57:22.123666",
+   "created_at": "2026-12-17T11:38:49.996762",
+   "updated_at": "2026-12-17T11:38:49.996762",
    "risk_basis": "Stima dell'AI dalle notizie OMS",
    "risk_doc": "2026-DON631",
    "risk_doc_date": "2026-12-03",
-   "risk_assigned_at": "2026-12-16T15:57:22.123644"
+   "risk_assigned_at": "2026-12-17T11:38:49.996740"
   },
   {
    "id": "el_nino_phenomenon",
    "label": "El Niño Phenomenon",
    "type": "ResearchInstitute",
    "domain": "health",
-   "region": "Global",
-   "description": "Fenomeno climatico che altera patterns di pioggia e aumenta temperature favorendo focolai",
+   "region": null,
+   "description": "Fenomeno climatico che altera precipitazioni e temperature aumentando riproduzione vettori.",
    "risk_score": 68,
-   "created_at": "2026-12-16T15:57:22.123666",
-   "updated_at": "2026-12-16T15:57:22.123666",
+   "created_at": "2026-12-17T11:38:49.996762",
+   "updated_at": "2026-12-17T11:38:49.996762",
    "risk_basis": "Stima dell'AI dalle notizie OMS",
    "risk_doc": "2026-DON631",
    "risk_doc_date": "2026-12-03",
-   "risk_assigned_at": "2026-12-16T15:57:22.123644"
+   "risk_assigned_at": "2026-12-17T11:38:49.996740"
   },
   {
-   "id": "surveillance_system",
-   "label": "Global Surveillance and Response System",
+   "id": "surveillance_response",
+   "label": "WHO Surveillance and Response System",
    "type": "RegulatorAgency",
-   "domain": "health",
-   "region": "Global",
-   "description": "Sistema di sorveglianza rafforzato critico per mitigare impatto malattie arbovirali",
-   "risk_score": 25,
-   "created_at": "2026-12-16T15:57:22.123666",
-   "updated_at": "2026-12-16T15:57:22.123666",
-   "risk_basis": "Stima dell'AI dalle notizie OMS",
-   "risk_doc": "2026-DON631",
-   "risk_doc_date": "2026-12-03",
-   "risk_assigned_at": "2026-12-16T15:57:22.123644"
-  },
-  {
-   "id": "who_regions",
-   "label": "WHO Regions Network",
-   "type": "RegulatorAgency",
-   "domain": "health",
-   "region": "Global",
-   "description": "Reti regionali WHO con focolai attivi in aree precedentemente non colpite",
-   "risk_score": 70,
-   "created_at": "2026-12-16T15:57:22.123666",
-   "updated_at": "2026-12-16T15:57:22.123666",
-   "risk_basis": "Stima dell'AI dalle notizie OMS",
-   "risk_doc": "2026-DON631",
-   "risk_doc_date": "2026-12-03",
-   "risk_assigned_at": "2026-12-16T15:57:22.123644"
-  },
-  {
-   "id": "benzac_medicinale",
-   "label": "Benzac",
-   "type": "Person",
    "domain": "health",
    "region": null,
-   "description": "Medicinale per uso umano oggetto di revoca autorizzazione importazione parallela, codice 26A06449.",
+   "description": "Sistema di sorveglianza rafforzata e attività di risposta per mitigare impatto delle malattie arbovirali.",
    "risk_score": 15,
-   "created_at": "2026-12-16T15:57:26.718981",
-   "updated_at": "2026-12-16T15:57:26.718981",
-   "risk_basis": "Stima dell'AI dalle fonti italiane",
-   "risk_doc": "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26A06449/SG",
-   "risk_doc_date": "2026-12-15",
-   "risk_assigned_at": "2026-12-16T15:57:26.718965"
+   "created_at": "2026-12-17T11:38:49.996762",
+   "updated_at": "2026-12-17T11:38:49.996762",
+   "risk_basis": "Stima dell'AI dalle notizie OMS",
+   "risk_doc": "2026-DON631",
+   "risk_doc_date": "2026-12-03",
+   "risk_assigned_at": "2026-12-17T11:38:49.996740"
   },
   {
-   "id": "cabazitaxel_tillomed",
-   "label": "Cabazitaxel Tillomed",
-   "type": "PharmaProduct",
-   "domain": "health",
-   "region": null,
-   "description": "Medicinale per uso umano in ritiro dal commercio per rinuncia autorizzazione.",
-   "risk_score": 25,
-   "created_at": "2026-12-16T15:57:26.718981",
-   "updated_at": "2026-12-16T15:57:26.718981",
-   "risk_basis": "Stima dell'AI dalle fonti italiane",
-   "risk_doc": "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26A06450/SG",
-   "risk_doc_date": "2026-12-15",
-   "risk_assigned_at": "2026-12-16T15:57:26.718965"
-  },
-  {
-   "id": "tillomed_pharma",
-   "label": "Tillomed Laboratories",
+   "id": "metocal_vitamina_d3",
+   "label": "Metocal Vitamina D3",
    "type": "PharmaCompany",
    "domain": "health",
    "region": null,
-   "description": "Produttore del medicinale Cabazitaxel Tillomed oggetto di revoca.",
-   "risk_score": 15,
-   "created_at": "2026-12-16T15:57:26.718981",
-   "updated_at": "2026-12-16T15:57:26.718981",
+   "description": "Medicinale per uso umano a base di vitamina D3, soggetto a revoca autorizzazione commercio.",
+   "risk_score": 25,
+   "created_at": "2026-12-17T11:38:52.875609",
+   "updated_at": "2026-12-17T11:38:52.875609",
    "risk_basis": "Stima dell'AI dalle fonti italiane",
-   "risk_doc": "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26A06450/SG",
-   "risk_doc_date": "2026-12-15",
-   "risk_assigned_at": "2026-12-16T15:57:26.718965"
+   "risk_doc": "https://www.gazzettaufficiale.it/eli/id/2026/12/16/26A06453/SG",
+   "risk_doc_date": "2026-12-16",
+   "risk_assigned_at": "2026-12-17T11:38:52.875594"
+  },
+  {
+   "id": "labigat",
+   "label": "Labigat",
+   "type": "Drug",
+   "domain": "health",
+   "region": null,
+   "description": "Medicinale per uso umano - Codice autorizzazione 26A06454.",
+   "risk_score": 15,
+   "created_at": "2026-12-17T11:38:52.875609",
+   "updated_at": "2026-12-17T11:38:52.875609",
+   "risk_basis": "Stima dell'AI dalle fonti italiane",
+   "risk_doc": "https://www.gazzettaufficiale.it/eli/id/2026/12/16/26A06454/SG",
+   "risk_doc_date": "2026-12-16",
+   "risk_assigned_at": "2026-12-17T11:38:52.875594"
   }
  ],
  "edges": [
@@ -8138,8 +8126,7 @@
     "2026-DON619",
     "2026-DON618",
     "2026-DON625",
-    "2026-DON630",
-    "2026-DON632"
+    "2026-DON630"
    ]
   },
   {
@@ -8219,7 +8206,8 @@
     "2026-DON616",
     "2026-DON615",
     "2026-DON621",
-    "2026-DON622"
+    "2026-DON622",
+    "2026-DON632"
    ]
   },
   {
@@ -8897,11 +8885,7 @@
    "risk_score": 75,
    "source_doc": "2026-DON619",
    "date": "2026-10-06",
-   "created_at": "2026-10-10T11:09:17.216484",
-   "source_docs": [
-    "2026-DON619",
-    "2026-DON632"
-   ]
+   "created_at": "2026-10-10T11:09:17.216484"
   },
   {
    "id": "moh_cd_prov_cd_bas_uele_CONTROLLA",
@@ -9030,8 +9014,8 @@
    "source": "ecdc",
    "target": "evt_ebola_cd",
    "type": "INDAGA_SU",
-   "fact": "ECDC monitora rischio di diffusione transfrontaliera dell'epidemia Ebola verso l'Europa.",
-   "risk_score": 68,
+   "fact": "ECDC monitora minaccia epidemiologica globale causata da Ebola Bundibugyo in RDC.",
+   "risk_score": 75,
    "source_doc": "2026-DON616",
    "date": "2026-08",
    "created_at": "2026-10-10T20:33:53.999519",
@@ -9039,7 +9023,8 @@
     "2026-DON616",
     "2026-DON618",
     "2026-DON617",
-    "2026-DON621"
+    "2026-DON621",
+    "2026-DON632"
    ]
   },
   {
@@ -10999,15 +10984,11 @@
    "source": "prov_cd_ituri",
    "target": "evt_ebola_cd",
    "type": "RISCHIO_PER",
-   "fact": "Provincia epicentro epidemia con trasmissione attiva e accesso limitato per insicurezza",
-   "risk_score": 99,
+   "fact": "Provincia della RDC colpita da epidemia Ebola",
+   "risk_score": 95,
    "source_doc": "2026-DON616",
    "date": "2026-08",
-   "created_at": "2026-10-16T09:43:55.963130",
-   "source_docs": [
-    "2026-DON616",
-    "2026-DON632"
-   ]
+   "created_at": "2026-10-16T09:43:55.963130"
   },
   {
    "id": "moh_sa_evt_mers_sa_INDAGA_SU",
@@ -20952,11 +20933,7 @@
    "risk_score": 25,
    "source_doc": "2026-DON624",
    "date": "2026-10",
-   "created_at": "2026-11-06T12:55:08.769588",
-   "source_docs": [
-    "2026-DON624",
-    "2026-DON635"
-   ]
+   "created_at": "2026-11-06T12:55:08.769588"
   },
   {
    "id": "who_african_region_burkina_faso_health_COLLABORA_CON",
@@ -23589,7 +23566,7 @@
    "risk_score": 85,
    "source_doc": "Z-0529-2027",
    "date": "2026-12-09",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Indianapolis",
@@ -23625,7 +23602,7 @@
    "risk_score": 85,
    "source_doc": "Z-0497-2027",
    "date": "2026-12-09",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Mahwah",
@@ -23661,7 +23638,7 @@
    "risk_score": 85,
    "source_doc": "Z-0497-2027",
    "date": "2026-12-09",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Mahwah",
@@ -23697,7 +23674,7 @@
    "risk_score": 55,
    "source_doc": "Z-0593-2027",
    "date": "2026-12-09",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Galway",
@@ -23733,7 +23710,7 @@
    "risk_score": 85,
    "source_doc": "Z-0528-2027",
    "date": "2026-12-09",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Indianapolis",
@@ -23769,7 +23746,7 @@
    "risk_score": 55,
    "source_doc": "Z-0588-2027",
    "date": "2026-12-09",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Waltham",
@@ -23805,7 +23782,7 @@
    "risk_score": 55,
    "source_doc": "Z-0585-2027",
    "date": "2026-12-09",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Waltham",
@@ -23841,7 +23818,7 @@
    "risk_score": 55,
    "source_doc": "Z-0586-2027",
    "date": "2026-12-09",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Waltham",
@@ -23877,7 +23854,7 @@
    "risk_score": 55,
    "source_doc": "Z-0563-2027",
    "date": "2026-12-09",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Singapore",
@@ -23913,7 +23890,7 @@
    "risk_score": 55,
    "source_doc": "Z-0563-2027",
    "date": "2026-12-09",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Singapore",
@@ -23949,7 +23926,7 @@
    "risk_score": 55,
    "source_doc": "Z-0564-2027",
    "date": "2026-12-09",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Singapore",
@@ -23985,7 +23962,7 @@
    "risk_score": 55,
    "source_doc": "Z-0564-2027",
    "date": "2026-12-09",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Singapore",
@@ -24021,7 +23998,7 @@
    "risk_score": 55,
    "source_doc": "Z-0584-2027",
    "date": "2026-12-09",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Waltham",
@@ -24057,7 +24034,7 @@
    "risk_score": 85,
    "source_doc": "Z-0496-2027",
    "date": "2026-12-09",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Mahwah",
@@ -24093,7 +24070,7 @@
    "risk_score": 85,
    "source_doc": "Z-0496-2027",
    "date": "2026-12-09",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Mahwah",
@@ -24129,7 +24106,7 @@
    "risk_score": 55,
    "source_doc": "Z-0587-2027",
    "date": "2026-12-09",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Waltham",
@@ -24165,7 +24142,7 @@
    "risk_score": 55,
    "source_doc": "Z-0565-2027",
    "date": "2026-12-09",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Singapore",
@@ -24201,7 +24178,7 @@
    "risk_score": 55,
    "source_doc": "Z-0565-2027",
    "date": "2026-12-09",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Singapore",
@@ -24237,7 +24214,7 @@
    "risk_score": 55,
    "source_doc": "Z-0589-2027",
    "date": "2026-12-09",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Waltham",
@@ -24273,7 +24250,7 @@
    "risk_score": 55,
    "source_doc": "Z-0527-2027",
    "date": "2026-12-02",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Montreal",
@@ -24310,7 +24287,7 @@
    "risk_score": 55,
    "source_doc": "Z-0527-2027",
    "date": "2026-12-02",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Montreal",
@@ -24347,7 +24324,7 @@
    "risk_score": 55,
    "source_doc": "Z-0545-2027",
    "date": "2026-12-02",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Rastatt",
@@ -24384,7 +24361,7 @@
    "risk_score": 55,
    "source_doc": "Z-0545-2027",
    "date": "2026-12-02",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Rastatt",
@@ -24421,7 +24398,7 @@
    "risk_score": 85,
    "source_doc": "Z-0537-2027",
    "date": "2026-12-02",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Alameda",
@@ -24458,7 +24435,7 @@
    "risk_score": 85,
    "source_doc": "Z-0537-2027",
    "date": "2026-12-02",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Alameda",
@@ -24495,7 +24472,7 @@
    "risk_score": 55,
    "source_doc": "Z-0544-2027",
    "date": "2026-12-02",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Rastatt",
@@ -24532,7 +24509,7 @@
    "risk_score": 55,
    "source_doc": "Z-0544-2027",
    "date": "2026-12-02",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Rastatt",
@@ -24569,7 +24546,7 @@
    "risk_score": 55,
    "source_doc": "Z-0550-2027",
    "date": "2026-12-02",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Lugano",
@@ -24606,7 +24583,7 @@
    "risk_score": 55,
    "source_doc": "Z-0550-2027",
    "date": "2026-12-02",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Lugano",
@@ -24643,7 +24620,7 @@
    "risk_score": 55,
    "source_doc": "Z-0543-2027",
    "date": "2026-12-02",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Rastatt",
@@ -24680,7 +24657,7 @@
    "risk_score": 55,
    "source_doc": "Z-0543-2027",
    "date": "2026-12-02",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Rastatt",
@@ -24717,7 +24694,7 @@
    "risk_score": 55,
    "source_doc": "Z-0553-2027",
    "date": "2026-12-02",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Greensboro",
@@ -24754,7 +24731,7 @@
    "risk_score": 55,
    "source_doc": "Z-0553-2027",
    "date": "2026-12-02",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Greensboro",
@@ -24791,7 +24768,7 @@
    "risk_score": 55,
    "source_doc": "Z-0504-2027",
    "date": "2026-12-02",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Princeton",
@@ -24828,7 +24805,7 @@
    "risk_score": 55,
    "source_doc": "Z-0504-2027",
    "date": "2026-12-02",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Princeton",
@@ -24865,7 +24842,7 @@
    "risk_score": 85,
    "source_doc": "Z-0538-2027",
    "date": "2026-12-02",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Alameda",
@@ -24902,7 +24879,7 @@
    "risk_score": 85,
    "source_doc": "Z-0538-2027",
    "date": "2026-12-02",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Alameda",
@@ -24939,7 +24916,7 @@
    "risk_score": 55,
    "source_doc": "Z-0542-2027",
    "date": "2026-12-02",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Rastatt",
@@ -24976,7 +24953,7 @@
    "risk_score": 55,
    "source_doc": "Z-0542-2027",
    "date": "2026-12-02",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Rastatt",
@@ -25013,7 +24990,7 @@
    "risk_score": 55,
    "source_doc": "Z-0546-2027",
    "date": "2026-12-02",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Rastatt",
@@ -25050,7 +25027,7 @@
    "risk_score": 55,
    "source_doc": "Z-0546-2027",
    "date": "2026-12-02",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Rastatt",
@@ -25087,7 +25064,7 @@
    "risk_score": 55,
    "source_doc": "Z-0535-2027",
    "date": "2026-12-02",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Hamburg",
@@ -25124,7 +25101,7 @@
    "risk_score": 55,
    "source_doc": "Z-0535-2027",
    "date": "2026-12-02",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Hamburg",
@@ -25161,7 +25138,7 @@
    "risk_score": 85,
    "source_doc": "Z-0536-2027",
    "date": "2026-12-02",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Alameda",
@@ -25198,7 +25175,7 @@
    "risk_score": 85,
    "source_doc": "Z-0536-2027",
    "date": "2026-12-02",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Alameda",
@@ -25235,7 +25212,7 @@
    "risk_score": 55,
    "source_doc": "Z-0482-2027",
    "date": "2026-11-25",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Best",
@@ -25272,7 +25249,7 @@
    "risk_score": 55,
    "source_doc": "Z-0482-2027",
    "date": "2026-11-25",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Best",
@@ -25309,7 +25286,7 @@
    "risk_score": 55,
    "source_doc": "Z-0472-2027",
    "date": "2026-11-25",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Brea",
@@ -25346,7 +25323,7 @@
    "risk_score": 55,
    "source_doc": "Z-0472-2027",
    "date": "2026-11-25",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Brea",
@@ -25383,7 +25360,7 @@
    "risk_score": 55,
    "source_doc": "Z-0473-2027",
    "date": "2026-11-25",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Bothell",
@@ -25420,7 +25397,7 @@
    "risk_score": 55,
    "source_doc": "Z-0448-2027",
    "date": "2026-11-25",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Florence",
@@ -25457,7 +25434,7 @@
    "risk_score": 55,
    "source_doc": "Z-0448-2027",
    "date": "2026-11-25",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Florence",
@@ -25494,7 +25471,7 @@
    "risk_score": 55,
    "source_doc": "Z-0393-2027",
    "date": "2026-11-18",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Issaquah",
@@ -25531,7 +25508,7 @@
    "risk_score": 55,
    "source_doc": "Z-0393-2027",
    "date": "2026-11-18",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Issaquah",
@@ -25568,7 +25545,7 @@
    "risk_score": 55,
    "source_doc": "Z-0391-2027",
    "date": "2026-11-18",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Andover",
@@ -25605,7 +25582,7 @@
    "risk_score": 55,
    "source_doc": "Z-0391-2027",
    "date": "2026-11-18",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Andover",
@@ -25642,7 +25619,7 @@
    "risk_score": 55,
    "source_doc": "Z-0389-2027",
    "date": "2026-11-18",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Andover",
@@ -25679,7 +25656,7 @@
    "risk_score": 55,
    "source_doc": "Z-0389-2027",
    "date": "2026-11-18",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Andover",
@@ -25716,7 +25693,7 @@
    "risk_score": 55,
    "source_doc": "Z-0390-2027",
    "date": "2026-11-18",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Andover",
@@ -25753,7 +25730,7 @@
    "risk_score": 55,
    "source_doc": "Z-0390-2027",
    "date": "2026-11-18",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Andover",
@@ -25790,7 +25767,7 @@
    "risk_score": 55,
    "source_doc": "Z-0428-2027",
    "date": "2026-11-18",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Bothell",
@@ -25827,7 +25804,7 @@
    "risk_score": 55,
    "source_doc": "Z-0386-2027",
    "date": "2026-11-18",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Andover",
@@ -25864,7 +25841,7 @@
    "risk_score": 55,
    "source_doc": "Z-0386-2027",
    "date": "2026-11-18",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Andover",
@@ -25901,7 +25878,7 @@
    "risk_score": 55,
    "source_doc": "Z-0385-2027",
    "date": "2026-11-18",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Andover",
@@ -25938,7 +25915,7 @@
    "risk_score": 55,
    "source_doc": "Z-0385-2027",
    "date": "2026-11-18",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Andover",
@@ -25975,7 +25952,7 @@
    "risk_score": 55,
    "source_doc": "Z-0365-2027",
    "date": "2026-11-18",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Tarrytown",
@@ -26012,7 +25989,7 @@
    "risk_score": 55,
    "source_doc": "Z-0365-2027",
    "date": "2026-11-18",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Tarrytown",
@@ -26049,7 +26026,7 @@
    "risk_score": 55,
    "source_doc": "Z-0384-2027",
    "date": "2026-11-18",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Andover",
@@ -26086,7 +26063,7 @@
    "risk_score": 55,
    "source_doc": "Z-0384-2027",
    "date": "2026-11-18",
-   "created_at": "2026-12-16T15:57:05.943843",
+   "created_at": "2026-12-17T11:38:34.327780",
    "record": {
     "status": "Ongoing",
     "city": "Andover",
@@ -26115,345 +26092,317 @@
    }
   },
   {
-   "id": "who_avian_flu_h5n1_INDAGA_SU",
-   "source": "who",
-   "target": "avian_flu_h5n1",
-   "type": "INDAGA_SU",
-   "fact": "WHO segnala e monitora attivamente la diffusione del virus dell'influenza aviaria H5N1 a livello globale.",
-   "risk_score": 85,
-   "source_doc": "2026-DON635",
-   "date": "2025",
-   "created_at": "2026-12-16T15:57:22.143907"
-  },
-  {
-   "id": "who_mpox_2025_INDAGA_SU",
-   "source": "who",
-   "target": "mpox_2025",
-   "type": "INDAGA_SU",
-   "fact": "WHO registra e traccia focolai di mpox come evento acuto di sanità pubblica globale.",
-   "risk_score": 75,
-   "source_doc": "2026-DON635",
-   "date": "2025",
-   "created_at": "2026-12-16T15:57:22.143907"
-  },
-  {
-   "id": "who_mers_cov_2_INDAGA_SU",
-   "source": "who",
-   "target": "mers_cov_2",
-   "type": "INDAGA_SU",
-   "fact": "WHO monitora la circolazione di MERS-CoV tra i patogeni emergenti critici.",
-   "risk_score": 70,
-   "source_doc": "2026-DON635",
-   "date": "2025",
-   "created_at": "2026-12-16T15:57:22.143907"
-  },
-  {
-   "id": "who_sudan_virus_INDAGA_SU",
-   "source": "who",
-   "target": "sudan_virus",
-   "type": "INDAGA_SU",
-   "fact": "WHO segnala Sudan virus disease come minaccia sanitaria acuta di rilevanza globale.",
-   "risk_score": 80,
-   "source_doc": "2026-DON635",
-   "date": "2025",
-   "created_at": "2026-12-16T15:57:22.143907"
-  },
-  {
    "id": "who_ihr_2005_REGOLA",
    "source": "who",
    "target": "ihr_2005",
    "type": "REGOLA",
-   "fact": "WHO implementa il framework IHR 2005 per la segnalazione obbligatoria di eventi epidemiologici transnazionali.",
-   "risk_score": 0,
-   "source_doc": "2026-DON635",
-   "date": "2005",
-   "created_at": "2026-12-16T15:57:22.143907"
-  },
-  {
-   "id": "who_african_region_avian_flu_h5n1_RISCHIO_PER",
-   "source": "who_african_region",
-   "target": "avian_flu_h5n1",
-   "type": "RISCHIO_PER",
-   "fact": "Regione africana WHO segnala diffusione significativa di influenza aviaria H5N1 nel 2025.",
-   "risk_score": 80,
+   "fact": "WHO implementa e monitora il rispetto del quadro normativo IHR 2005 globalmente.",
+   "risk_score": 15,
    "source_doc": "2026-DON635",
    "date": "2025",
-   "created_at": "2026-12-16T15:57:22.143907"
+   "created_at": "2026-12-17T11:38:50.036102"
   },
   {
-   "id": "americas_region_who_mpox_2025_RISCHIO_PER",
-   "source": "americas_region_who",
-   "target": "mpox_2025",
-   "type": "RISCHIO_PER",
-   "fact": "Regione Americhe riporta numero elevato di eventi mpox nel 2025.",
-   "risk_score": 70,
+   "id": "african_region_who_COLLABORA_CON",
+   "source": "african_region",
+   "target": "who",
+   "type": "COLLABORA_CON",
+   "fact": "Regione africana segnala 401 eventi sanitari acuti a WHO secondo IHR.",
+   "risk_score": 82,
    "source_doc": "2026-DON635",
    "date": "2025",
-   "created_at": "2026-12-16T15:57:22.143907"
+   "created_at": "2026-12-17T11:38:50.036102"
   },
   {
-   "id": "western_pacific_who_avian_flu_h5n1_RISCHIO_PER",
-   "source": "western_pacific_who",
-   "target": "avian_flu_h5n1",
-   "type": "RISCHIO_PER",
-   "fact": "Regione Pacifico occidentale WHO registra focolai critici di influenza aviaria H5N1.",
+   "id": "avian_flu_h5n1_who_INDAGA_SU",
+   "source": "avian_flu_h5n1",
+   "target": "who",
+   "type": "INDAGA_SU",
+   "fact": "WHO conduce valutazioni rapide sui rischi dell'influenza aviaria A(H5N1) a potenziale pandemico.",
    "risk_score": 85,
    "source_doc": "2026-DON635",
    "date": "2025",
-   "created_at": "2026-12-16T15:57:22.143907"
+   "created_at": "2026-12-17T11:38:50.036102"
   },
   {
-   "id": "who_glews_platform_COLLABORA_CON",
-   "source": "who",
-   "target": "glews_platform",
-   "type": "COLLABORA_CON",
-   "fact": "WHO utilizza piattaforma GLEWS+ per sorveglianza integrata minacce all'interfaccia umano-animale-ecosistema.",
-   "risk_score": 0,
+   "id": "mpox_who_INDAGA_SU",
+   "source": "mpox",
+   "target": "who",
+   "type": "INDAGA_SU",
+   "fact": "WHO monitora e pubblica rapporti di situazione epidemiologica su Mpox nel 2025.",
+   "risk_score": 75,
    "source_doc": "2026-DON635",
    "date": "2025",
-   "created_at": "2026-12-16T15:57:22.143907"
+   "created_at": "2026-12-17T11:38:50.036102"
   },
   {
-   "id": "who_americas_region_who_CONTROLLA",
-   "source": "who",
-   "target": "americas_region_who",
-   "type": "CONTROLLA",
-   "fact": "WHO coordina sorveglianza epidemiologica e comunicazione rischi nella regione Americhe.",
-   "risk_score": 0,
+   "id": "mers_cov_2_who_INDAGA_SU",
+   "source": "mers_cov_2",
+   "target": "who",
+   "type": "INDAGA_SU",
+   "fact": "WHO segnala e valuta il rischio epidemiologico di MERS-CoV a livello globale.",
+   "risk_score": 72,
    "source_doc": "2026-DON635",
-   "date": null,
-   "created_at": "2026-12-16T15:57:22.143907"
+   "date": "2025",
+   "created_at": "2026-12-17T11:38:50.036102"
   },
   {
-   "id": "who_western_pacific_who_CONTROLLA",
-   "source": "who",
-   "target": "western_pacific_who",
-   "type": "CONTROLLA",
-   "fact": "WHO supervisiona sistemi di allarme precoce e risposta sanitaria nella regione Pacifico occidentale.",
-   "risk_score": 0,
+   "id": "sudan_virus_who_INDAGA_SU",
+   "source": "sudan_virus",
+   "target": "who",
+   "type": "INDAGA_SU",
+   "fact": "WHO conduce valutazioni di rischio rapide per Sudan Virus Disease nel 2025.",
+   "risk_score": 78,
    "source_doc": "2026-DON635",
-   "date": null,
-   "created_at": "2026-12-16T15:57:22.143907"
+   "date": "2025",
+   "created_at": "2026-12-17T11:38:50.036102"
   },
   {
-   "id": "drc_surveillance_system_health_zones_affected_CONTROLLA",
-   "source": "drc_surveillance_system",
-   "target": "health_zones_affected",
+   "id": "who_glews_platform_CONTROLLA",
+   "source": "who",
+   "target": "glews_platform",
    "type": "CONTROLLA",
-   "fact": "Operazioni surveillance impedite da insicurezza, risorse insufficienti e sfollamenti comunità",
+   "fact": "WHO gestisce piattaforma GLEWS+ per sorveglianza integrata minacce sanitarie emergenti.",
+   "risk_score": 20,
+   "source_doc": "2026-DON635",
+   "date": "2025",
+   "created_at": "2026-12-17T11:38:50.036102"
+  },
+  {
+   "id": "western_pacific_glews_platform_COLLABORA_CON",
+   "source": "western_pacific",
+   "target": "glews_platform",
+   "type": "COLLABORA_CON",
+   "fact": "Regione Pacifico occidentale fornisce dati a GLEWS+ con 140 segnali registrati nel 2025.",
+   "risk_score": 78,
+   "source_doc": "2026-DON635",
+   "date": "2025",
+   "created_at": "2026-12-17T11:38:50.036102"
+  },
+  {
+   "id": "americas_region_who_COLLABORA_CON",
+   "source": "americas_region",
+   "target": "who",
+   "type": "COLLABORA_CON",
+   "fact": "Regione Americhe segnala elevato numero eventi sanitari pubblici acuti a WHO.",
+   "risk_score": 75,
+   "source_doc": "2026-DON635",
+   "date": "2025",
+   "created_at": "2026-12-17T11:38:50.036102"
+  },
+  {
+   "id": "who_african_region_REGOLA",
+   "source": "who",
+   "target": "african_region",
+   "type": "REGOLA",
+   "fact": "WHO fornisce allerte EIS e rapporti DON per Punti Focali Nazionali della Regione africana.",
+   "risk_score": 82,
+   "source_doc": "2026-DON635",
+   "date": "2025",
+   "created_at": "2026-12-17T11:38:50.036102"
+  },
+  {
+   "id": "avian_flu_h5n1_african_region_RISCHIO_PER",
+   "source": "avian_flu_h5n1",
+   "target": "african_region",
+   "type": "RISCHIO_PER",
+   "fact": "Influenza aviaria A(H5N1) rappresenta minaccia critica nella Regione africana nel 2025.",
+   "risk_score": 88,
+   "source_doc": "2026-DON635",
+   "date": "2025",
+   "created_at": "2026-12-17T11:38:50.036102"
+  },
+  {
+   "id": "sudan_virus_african_region_RISCHIO_PER",
+   "source": "sudan_virus",
+   "target": "african_region",
+   "type": "RISCHIO_PER",
+   "fact": "Sudan Virus Disease rappresenta rischio epidemiologico acuto in Africa nel 2025.",
+   "risk_score": 86,
+   "source_doc": "2026-DON635",
+   "date": "2025",
+   "created_at": "2026-12-17T11:38:50.036102"
+  },
+  {
+   "id": "who_moh_cd_CONTROLLA",
+   "source": "who",
+   "target": "moh_cd",
+   "type": "CONTROLLA",
+   "fact": "WHO monitora e coordina la risposta epidemiologica della RDC per focolaio Ebola Bundibugyo.",
+   "risk_score": 85,
+   "source_doc": "2026-DON632",
+   "date": "2026-12",
+   "created_at": "2026-12-17T11:38:50.036102"
+  },
+  {
+   "id": "un_security_council_zone_sanitarie_rdc_RISCHIO_PER",
+   "source": "un_security_council",
+   "target": "zone_sanitarie_rdc",
+   "type": "RISCHIO_PER",
+   "fact": "Insicurezza e sfollamenti limitano sorveglianza epidemiologica e operazioni di risposta sanitaria.",
+   "risk_score": 92,
+   "source_doc": "2026-DON632",
+   "date": "2026-12",
+   "created_at": "2026-12-17T11:38:50.036102"
+  },
+  {
+   "id": "moh_cd_zone_sanitarie_rdc_CONTROLLA",
+   "source": "moh_cd",
+   "target": "zone_sanitarie_rdc",
+   "type": "CONTROLLA",
+   "fact": "Autorità RDC supervisiona 69 zone sanitarie colpite da epidemia Ebola Bundibugyo.",
+   "risk_score": 88,
+   "source_doc": "2026-DON632",
+   "date": "2026-12",
+   "created_at": "2026-12-17T11:38:50.036102"
+  },
+  {
+   "id": "un_security_council_prov_cd_nord_kivu_RISCHIO_PER",
+   "source": "un_security_council",
+   "target": "prov_cd_nord_kivu",
+   "type": "RISCHIO_PER",
+   "fact": "Insicurezza compromette seguiti contatti al di sotto target operazionale 95% in Nord Kivu.",
    "risk_score": 94,
    "source_doc": "2026-DON632",
    "date": "2026-12",
-   "created_at": "2026-12-16T15:57:22.143907"
-  },
-  {
-   "id": "prov_cd_nord_kivu_drc_surveillance_system_RISCHIO_PER",
-   "source": "prov_cd_nord_kivu",
-   "target": "drc_surveillance_system",
-   "type": "RISCHIO_PER",
-   "fact": "Performance follow-up contatti 79-84% ben sotto target 95% per insicurezza e mobilità limitate",
-   "risk_score": 93,
-   "source_doc": "2026-DON632",
-   "date": "2026-12",
-   "created_at": "2026-12-16T15:57:22.143907"
-  },
-  {
-   "id": "health_zones_affected_country_cd_RISCHIO_PER",
-   "source": "health_zones_affected",
-   "target": "country_cd",
-   "type": "RISCHIO_PER",
-   "fact": "44 su 69 zone sanitarie con trasmissione attiva e 249 aree interessate in 8 province",
-   "risk_score": 96,
-   "source_doc": "2026-DON632",
-   "date": "2026-12",
-   "created_at": "2026-12-16T15:57:22.143907"
+   "created_at": "2026-12-17T11:38:50.036102"
   },
   {
    "id": "who_evt_dengue_INDAGA_SU",
    "source": "who",
    "target": "evt_dengue",
    "type": "INDAGA_SU",
-   "fact": "WHO valuta rischio pubblico moderato per dengue con focolai in multiple regioni",
-   "risk_score": 65,
+   "fact": "WHO monitora focolai dengue confermati in multiple regioni con trasmissione attiva.",
+   "risk_score": 75,
    "source_doc": "2026-DON631",
    "date": null,
-   "created_at": "2026-12-16T15:57:22.143907"
+   "created_at": "2026-12-17T11:38:50.036102"
   },
   {
    "id": "who_evt_chikungunya_INDAGA_SU",
    "source": "who",
    "target": "evt_chikungunya",
    "type": "INDAGA_SU",
-   "fact": "WHO monitora trasmissione aumentata di chikungunya in diverse aree geografiche",
-   "risk_score": 60,
+   "fact": "WHO valuta chikungunya come minaccia in espansione geografica con trasmissione emergente.",
+   "risk_score": 70,
    "source_doc": "2026-DON631",
    "date": null,
-   "created_at": "2026-12-16T15:57:22.143907"
+   "created_at": "2026-12-17T11:38:50.036102"
   },
   {
-   "id": "who_zika_virus_INDAGA_SU",
+   "id": "who_zika_outbreak_INDAGA_SU",
    "source": "who",
-   "target": "zika_virus",
+   "target": "zika_outbreak",
    "type": "INDAGA_SU",
-   "fact": "WHO valuta rischio pubblico moderato per Zika con distribuzione geografica espansa",
-   "risk_score": 60,
+   "fact": "WHO assessa Zika virus con rischio sanitario pubblico moderato ma trasmissione confermata.",
+   "risk_score": 65,
    "source_doc": "2026-DON631",
    "date": null,
-   "created_at": "2026-12-16T15:57:22.143907"
+   "created_at": "2026-12-17T11:38:50.036102"
   },
   {
-   "id": "aedes_mosquito_evt_dengue_RISCHIO_PER",
-   "source": "aedes_mosquito",
+   "id": "aedes_vector_evt_dengue_RISCHIO_PER",
+   "source": "aedes_vector",
    "target": "evt_dengue",
    "type": "RISCHIO_PER",
-   "fact": "Vettori Aedes competenti facilitano trasmissione dengue in aree geografiche più ampie",
+   "fact": "Zanzare Aedes competenti trasmettono dengue con distribuzione geografica in espansione.",
    "risk_score": 78,
    "source_doc": "2026-DON631",
    "date": null,
-   "created_at": "2026-12-16T15:57:22.143907"
+   "created_at": "2026-12-17T11:38:50.036102"
   },
   {
-   "id": "aedes_mosquito_evt_chikungunya_RISCHIO_PER",
-   "source": "aedes_mosquito",
+   "id": "aedes_vector_evt_chikungunya_RISCHIO_PER",
+   "source": "aedes_vector",
    "target": "evt_chikungunya",
    "type": "RISCHIO_PER",
-   "fact": "Distribuzione estesa Aedes crea condizioni favorevoli per diffusione chikungunya",
+   "fact": "Vettori Aedes trasmettono chikungunya in aree precedentemente non colpite favorendo spread.",
    "risk_score": 75,
    "source_doc": "2026-DON631",
    "date": null,
-   "created_at": "2026-12-16T15:57:22.143907"
+   "created_at": "2026-12-17T11:38:50.036102"
   },
   {
-   "id": "aedes_mosquito_zika_virus_RISCHIO_PER",
-   "source": "aedes_mosquito",
-   "target": "zika_virus",
+   "id": "aedes_vector_zika_outbreak_RISCHIO_PER",
+   "source": "aedes_vector",
+   "target": "zika_outbreak",
    "type": "RISCHIO_PER",
-   "fact": "Vettori Aedes in espansione geografica aumentano rischio trasmissione Zika",
+   "fact": "Zanzare Aedes competenti diffondono Zika virus in condizioni climatiche favorevoli.",
    "risk_score": 72,
    "source_doc": "2026-DON631",
    "date": null,
-   "created_at": "2026-12-16T15:57:22.143907"
+   "created_at": "2026-12-17T11:38:50.036102"
+  },
+  {
+   "id": "el_nino_phenomenon_aedes_vector_RISCHIO_PER",
+   "source": "el_nino_phenomenon",
+   "target": "aedes_vector",
+   "type": "RISCHIO_PER",
+   "fact": "El Niño altera piogge e temperature aumentando riproduzione e sopravvivenza zanzare Aedes.",
+   "risk_score": 70,
+   "source_doc": "2026-DON631",
+   "date": null,
+   "created_at": "2026-12-17T11:38:50.036102"
   },
   {
    "id": "el_nino_phenomenon_evt_dengue_RISCHIO_PER",
    "source": "el_nino_phenomenon",
    "target": "evt_dengue",
    "type": "RISCHIO_PER",
-   "fact": "El Niño altera pioggia e temperatura favorendo riproduzione zanzare e focolai dengue",
+   "fact": "Fenomeno climatico El Niño incrementa condizioni favorevoli per focolai dengue globali.",
    "risk_score": 72,
    "source_doc": "2026-DON631",
    "date": null,
-   "created_at": "2026-12-16T15:57:22.143907"
+   "created_at": "2026-12-17T11:38:50.036102"
   },
   {
-   "id": "el_nino_phenomenon_aedes_mosquito_RISCHIO_PER",
-   "source": "el_nino_phenomenon",
-   "target": "aedes_mosquito",
-   "type": "RISCHIO_PER",
-   "fact": "Fenomeno climatico aumenta temperatures e umidità favorendo sopravvivenza vettore Aedes",
-   "risk_score": 70,
-   "source_doc": "2026-DON631",
-   "date": null,
-   "created_at": "2026-12-16T15:57:22.143907"
-  },
-  {
-   "id": "surveillance_system_evt_dengue_CONTROLLA",
-   "source": "surveillance_system",
+   "id": "surveillance_response_evt_dengue_CONTROLLA",
+   "source": "surveillance_response",
    "target": "evt_dengue",
    "type": "CONTROLLA",
-   "fact": "Sorveglianza rafforzata critica per mitigare impatto dengue e prevenire diffusione internazionale",
-   "risk_score": 35,
+   "fact": "Sistema sorveglianza WHO mitiga impatto dengue attraverso risposta rafforzata coordinata.",
+   "risk_score": 20,
    "source_doc": "2026-DON631",
    "date": null,
-   "created_at": "2026-12-16T15:57:22.143907"
+   "created_at": "2026-12-17T11:38:50.036102"
   },
   {
-   "id": "surveillance_system_evt_chikungunya_CONTROLLA",
-   "source": "surveillance_system",
+   "id": "surveillance_response_evt_chikungunya_CONTROLLA",
+   "source": "surveillance_response",
    "target": "evt_chikungunya",
    "type": "CONTROLLA",
-   "fact": "Sistema di risposta rafforzato essenziale per contenere trasmissione chikungunya",
-   "risk_score": 32,
+   "fact": "Attività sorveglianza riduce rischio diffusione chikungunya internazionale con monitoraggio attivo.",
+   "risk_score": 22,
    "source_doc": "2026-DON631",
    "date": null,
-   "created_at": "2026-12-16T15:57:22.143907"
+   "created_at": "2026-12-17T11:38:50.036102"
   },
   {
-   "id": "who_regions_evt_dengue_RISCHIO_PER",
-   "source": "who_regions",
-   "target": "evt_dengue",
-   "type": "RISCHIO_PER",
-   "fact": "Focolai attivi in multiple regioni WHO incluse aree precedentemente non colpite",
-   "risk_score": 76,
-   "source_doc": "2026-DON631",
-   "date": null,
-   "created_at": "2026-12-16T15:57:22.143907"
-  },
-  {
-   "id": "who_regions_surveillance_system_COLLABORA_CON",
-   "source": "who_regions",
-   "target": "surveillance_system",
-   "type": "COLLABORA_CON",
-   "fact": "Regioni WHO collaborano con sistema sorveglianza globale per risposta coordinata",
-   "risk_score": 20,
-   "source_doc": "2026-DON631",
-   "date": null,
-   "created_at": "2026-12-16T15:57:22.143907"
-  },
-  {
-   "id": "aifa_benzac_medicinale_REGOLA",
+   "id": "aifa_metocal_vitamina_d3_REGOLA",
    "source": "aifa",
-   "target": "benzac_medicinale",
+   "target": "metocal_vitamina_d3",
    "type": "REGOLA",
-   "fact": "AIFA ha revocato su rinuncia l'autorizzazione all'importazione parallela del medicinale Benzac.",
-   "risk_score": 25,
-   "source_doc": "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26A06449/SG",
-   "date": null,
-   "created_at": "2026-12-16T15:57:26.743325",
-   "doc_titles": {
-    "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26A06449/SG": "Gazzetta Ufficiale – AGENZIA ITALIANA DEL FARMACO - COMUNICATO"
-   }
-  },
-  {
-   "id": "aifa_cabazitaxel_tillomed_REGOLA",
-   "source": "aifa",
-   "target": "cabazitaxel_tillomed",
-   "type": "REGOLA",
-   "fact": "AIFA revoca autorizzazione all'immissione in commercio su rinuncia del titolare.",
+   "fact": "AIFA revoca su rinuncia l'autorizzazione immissione in commercio del medicinale Metocal Vitamina D3.",
    "risk_score": 20,
-   "source_doc": "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26A06450/SG",
+   "source_doc": "https://www.gazzettaufficiale.it/eli/id/2026/12/16/26A06453/SG",
    "date": null,
-   "created_at": "2026-12-16T15:57:26.743325",
+   "created_at": "2026-12-17T11:38:52.931184",
    "doc_titles": {
-    "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26A06450/SG": "Gazzetta Ufficiale – AGENZIA ITALIANA DEL FARMACO - COMUNICATO"
+    "https://www.gazzettaufficiale.it/eli/id/2026/12/16/26A06453/SG": "Gazzetta Ufficiale – AGENZIA ITALIANA DEL FARMACO - COMUNICATO"
    }
   },
   {
-   "id": "tillomed_pharma_cabazitaxel_tillomed_FORNISCE",
-   "source": "tillomed_pharma",
-   "target": "cabazitaxel_tillomed",
-   "type": "FORNISCE",
-   "fact": "Tillomed produce e distribuisce Cabazitaxel, medicinale oggetto di revoca.",
-   "risk_score": 25,
-   "source_doc": "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26A06450/SG",
+   "id": "aifa_labigat_REGOLA",
+   "source": "aifa",
+   "target": "labigat",
+   "type": "REGOLA",
+   "fact": "AIFA revoca su rinuncia l'autorizzazione all'immissione in commercio di Labigat.",
+   "risk_score": 20,
+   "source_doc": "https://www.gazzettaufficiale.it/eli/id/2026/12/16/26A06454/SG",
    "date": null,
-   "created_at": "2026-12-16T15:57:26.743325",
+   "created_at": "2026-12-17T11:38:52.931184",
    "doc_titles": {
-    "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26A06450/SG": "Gazzetta Ufficiale – AGENZIA ITALIANA DEL FARMACO - COMUNICATO"
-   }
-  },
-  {
-   "id": "tillomed_pharma_aifa_COLLABORA_CON",
-   "source": "tillomed_pharma",
-   "target": "aifa",
-   "type": "COLLABORA_CON",
-   "fact": "Titolare rinuncia volontariamente all'autorizzazione del medicinale presso AIFA.",
-   "risk_score": 15,
-   "source_doc": "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26A06450/SG",
-   "date": null,
-   "created_at": "2026-12-16T15:57:26.743325",
-   "doc_titles": {
-    "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26A06450/SG": "Gazzetta Ufficiale – AGENZIA ITALIANA DEL FARMACO - COMUNICATO"
+    "https://www.gazzettaufficiale.it/eli/id/2026/12/16/26A06454/SG": "Gazzetta Ufficiale – AGENZIA ITALIANA DEL FARMACO - COMUNICATO"
    }
   }
  ],
@@ -26469,41 +26418,41 @@
    "italy_impact": "Il documento OMS non nomina l'Italia.",
    "timeframe": null,
    "recommendation": "Consultare il documento OMS 2026-DON632 e le indicazioni del Ministero della Salute e dell'Istituto Superiore di Sanità.",
-   "created_at": "2026-12-16T15:57:38.735355",
+   "created_at": "2026-12-17T11:39:05.397939",
    "is_read": false
   },
   {
-   "id": "who_2026_don631",
-   "title": "OMS: \"Arboviral diseases (chikungunya, dengue, Zika) - Global\"",
-   "description": "OMS, Disease Outbreak News 2026-DON631 del 2026-12-03: \"Arboviral diseases, particularly dengue, chikungunya and Zika virus disease, pose a growing and evolving public health threat worldwide.\" \"recent increases in their transmission have been reported in several WHO Regions, including in previously unaffected areas.\"",
+   "id": "who_2026_don629",
+   "title": "OMS: \"Influenza A(H5N1) - United States of America\"",
+   "description": "OMS, Disease Outbreak News 2026-DON629 del 2026-11-24: \"Between 16 October and 4 November 2026, the United States of America, through its International Health Regulations (IHR) National Focal Point, notified WHO of three laboratory-confirmed human infections with influenza A(H5) virus in Washington State. These included one fatal case, the first reported death following exposure to infected dairy cattle or a related contaminated environment.\" \"For individuals with occupational exposure to these viruses, the risk of infection is considered low to moderate.\"",
    "severity": "HIGH",
    "entities_involved": "[]",
    "predicted_impact": null,
    "italy_relevance": null,
    "italy_impact": "Il documento OMS non nomina l'Italia.",
    "timeframe": null,
-   "recommendation": "Consultare il documento OMS 2026-DON631 e le indicazioni del Ministero della Salute e dell'Istituto Superiore di Sanità.",
-   "created_at": "2026-12-16T15:57:38.735355",
+   "recommendation": "Consultare il documento OMS 2026-DON629 e le indicazioni del Ministero della Salute e dell'Istituto Superiore di Sanità.",
+   "created_at": "2026-12-17T11:39:05.397939",
    "is_read": false
   },
   {
-   "id": "who_2026_don629",
-   "title": "OMS: \"Influenza A(H5N1) - United States of America\"",
-   "description": "OMS, Disease Outbreak News 2026-DON629 del 2026-11-24: \"Between 16 October and 4 November 2026, the United States of America, through its International Health Regulations (IHR) National Focal Point, notified WHO of three laboratory-confirmed human infections with influenza A(H5) virus in Washington State.\" \"These included one fatal case, the first reported death following exposure to infected dairy cattle or a related contaminated environment.\"",
+   "id": "who_2026_don631",
+   "title": "OMS: \"Arboviral diseases (chikungunya, dengue, Zika) - Global\"",
+   "description": "OMS, Disease Outbreak News 2026-DON631 del 2026-12-03: \"Arboviral diseases, particularly dengue, chikungunya and Zika virus disease, pose a growing and evolving public health threat worldwide.\" \"The expanded distribution of competent Aedes mosquito vectors is also creating conditions favourable for the spread of these diseases across a wider geographic area.\"",
    "severity": "MEDIUM",
    "entities_involved": "[]",
    "predicted_impact": null,
    "italy_relevance": null,
    "italy_impact": "Il documento OMS non nomina l'Italia.",
    "timeframe": null,
-   "recommendation": "Consultare il documento OMS 2026-DON629 e le indicazioni del Ministero della Salute e dell'Istituto Superiore di Sanità.",
-   "created_at": "2026-12-16T15:57:38.735355",
+   "recommendation": "Consultare il documento OMS 2026-DON631 e le indicazioni del Ministero della Salute e dell'Istituto Superiore di Sanità.",
+   "created_at": "2026-12-17T11:39:05.397939",
    "is_read": false
   },
   {
    "id": "who_2026_don635",
    "title": "OMS: \"WHO’s Global Public Health Intelligence Activities – 2025\"",
-   "description": "OMS, Disease Outbreak News 2026-DON635 del 2026-12-15: \"In 2025, 401 acute public health events were reported to WHO under the International Health Regulations (IHR, 2005).\" \"Some of the infectious diseases reported to WHO include avian influenza A(H5N1) and A(H9N2), mpox, Sudan virus disease, measles and Middle East Respiratory Syndrome Coronavirus (MERS-CoV).\"",
+   "description": "OMS, Disease Outbreak News 2026-DON635 del 2026-12-15: \"In 2025, 401 acute public health events were reported to WHO under the International Health Regulations (IHR, 2005). Infectious diseases remained the predominant hazard type, accounting for nearly 80% of events reported globally.\" \"Some of the infectious diseases reported to WHO include avian influenza A(H5N1) and A(H9N2), mpox, Sudan virus disease, measles and Middle East Respiratory Syndrome Coronavirus (MERS-CoV).\"",
    "severity": "MEDIUM",
    "entities_involved": "[]",
    "predicted_impact": null,
@@ -26511,7 +26460,7 @@
    "italy_impact": "Il documento OMS non nomina l'Italia.",
    "timeframe": null,
    "recommendation": "Consultare il documento OMS 2026-DON635 e le indicazioni del Ministero della Salute e dell'Istituto Superiore di Sanità.",
-   "created_at": "2026-12-16T15:57:38.735355",
+   "created_at": "2026-12-17T11:39:05.397939",
    "is_read": false
   },
   {
@@ -26524,8 +26473,8 @@
    "italy_relevance": null,
    "italy_impact": "La distribuzione indicata nel record FDA (campo distribution_pattern) include l'Italia.",
    "timeframe": null,
-   "recommendation": "Verificare presenza in inventario di ButterflyBVM READY R300/R308 e A100/A108 con lotti indicati in code_info. Consultare avviso fabbricante.",
-   "created_at": "2026-12-16T15:57:38.735355",
+   "recommendation": "Verificare presenza in inventario ButterflyBVM READY R300/R308 e A100/A108 con lotti indicati in code_info e eseguire Pre-Use Test prima dell'uso.",
+   "created_at": "2026-12-17T11:39:05.397939",
    "is_read": false
   },
   {
@@ -26538,8 +26487,8 @@
    "italy_relevance": null,
    "italy_impact": "La distribuzione indicata nel record FDA (campo distribution_pattern) include l'Italia.",
    "timeframe": null,
-   "recommendation": "Verificare presenza Cardiosave Rescue IABP codice 0998-00-0800-83, UDI-DI 10607567108407, numero seriale CH217677I5. Consultare avviso fabbricante.",
-   "created_at": "2026-12-16T15:57:38.735355",
+   "recommendation": "Verificare presenza Cardiosave Rescue IABP Product Code 0998-00-0800-83, UDI-DI 10607567108407, Serial Number CH217677I5 in inventario.",
+   "created_at": "2026-12-17T11:39:05.397939",
    "is_read": false
   },
   {
@@ -26552,8 +26501,8 @@
    "italy_relevance": null,
    "italy_impact": "La distribuzione indicata nel record FDA (campo distribution_pattern) include l'Italia.",
    "timeframe": null,
-   "recommendation": "Verificare presenza ButterflyBVM READY R300/R308 e A100/A108 con lotti 000109-000117 indicati. Consultare avviso fabbricante per istruzioni rimozione.",
-   "created_at": "2026-12-16T15:57:38.735355",
+   "recommendation": "Verificare presenza ButterflyBVM READY R300/R308 e A100/A108 con lotti 000109-000117 secondo code_info. Consultare avviso fabbricante.",
+   "created_at": "2026-12-17T11:39:05.397939",
    "is_read": false
   },
   {
@@ -26566,8 +26515,8 @@
    "italy_relevance": null,
    "italy_impact": "La distribuzione indicata nel record FDA (campo distribution_pattern) include l'Italia.",
    "timeframe": null,
-   "recommendation": "Verificare presenza Cardiosave Hybrid IABP codici 0998-00-0800-31/32/35/52/55 e numeri seriali elencati in code_info. Consultare avviso fabbricante.",
-   "created_at": "2026-12-16T15:57:38.735355",
+   "recommendation": "Verificare presenza Cardiosave Hybrid IABP con Product Codes e Serial Numbers elencati in code_info e consultare avviso fabbricante.",
+   "created_at": "2026-12-17T11:39:05.397939",
    "is_read": false
   },
   {
@@ -26580,8 +26529,8 @@
    "italy_relevance": null,
    "italy_impact": "La distribuzione indicata nel record FDA (campo distribution_pattern) include l'Italia.",
    "timeframe": null,
-   "recommendation": "Verificare presence Aerogen CNTS 60 mL AG-AS3085 lotti indicati in code_info. Controllare compatibilità siringhe ENFit. Consultare avviso fabbricante.",
-   "created_at": "2026-12-16T15:57:38.735355",
+   "recommendation": "Verificare presenza Aerogen CNTS 60 mL AG-AS3085 con lotti vendor 25I23009, 26E29001, 26F10013, 26G08043, 26I01012 in inventario.",
+   "created_at": "2026-12-17T11:39:05.397939",
    "is_read": false
   },
   {
@@ -26594,8 +26543,8 @@
    "italy_relevance": null,
    "italy_impact": "La distribuzione indicata nel record FDA (campo distribution_pattern) include l'Italia.",
    "timeframe": null,
-   "recommendation": "Verificare presence Beaver Mini-Blade REF BEAVER6900 lotti elencati in code_info per controllo integrità sigillatura. Consultare avviso fabbricante.",
-   "created_at": "2026-12-16T15:57:38.735355",
+   "recommendation": "Verificare presenza Beaver Mini-Blade REF BEAVER6900 con lotti elencati in code_info e consultare avviso fabbricante.",
+   "created_at": "2026-12-17T11:39:05.397939",
    "is_read": false
   },
   {
@@ -26608,8 +26557,8 @@
    "italy_relevance": null,
    "italy_impact": "La distribuzione indicata nel record FDA (campo distribution_pattern) include l'Italia.",
    "timeframe": null,
-   "recommendation": "Verificare presence Beaver Mini-Blade REF 364820 lotti indicati in code_info per controllo integrità sigillatura. Consultare avviso fabbricante.",
-   "created_at": "2026-12-16T15:57:38.735355",
+   "recommendation": "Verificare presenza Beaver Mini-Blade REF 364820 con lotti elencati in code_info e consultare avviso fabbricante.",
+   "created_at": "2026-12-17T11:39:05.397939",
    "is_read": false
   },
   {
@@ -26622,8 +26571,8 @@
    "italy_relevance": null,
    "italy_impact": "La distribuzione indicata nel record FDA (campo distribution_pattern) include l'Italia.",
    "timeframe": null,
-   "recommendation": "Verificare presence Beaver Lamellar Blade REF BEAVER6700 lotti elencati in code_info per controllo integrità sigillatura. Consultare avviso fabbricante.",
-   "created_at": "2026-12-16T15:57:38.735355",
+   "recommendation": "Verificare presenza Beaver Lamellar Blade REF BEAVER6700 con lotti elencati in code_info e consultare avviso fabbricante.",
+   "created_at": "2026-12-17T11:39:05.397939",
    "is_read": false
   }
  ]
