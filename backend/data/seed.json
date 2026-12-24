@@ -1,9 +1,9 @@
 {
  "version": 1,
- "exported_at": "2026-12-23T12:15:37.940497",
- "data_updated_at": "2026-12-23T12:15:37.806730",
+ "exported_at": "2026-12-24T12:23:47.193422",
+ "data_updated_at": "2026-12-24T12:23:47.066419",
  "refresh_info": {
-  "last_success": "2026-12-23T12:15:37.806730",
+  "last_success": "2026-12-24T12:23:47.066419",
   "contributed": [
    "openfda_drug",
    "openfda_device",
@@ -18,24 +18,25 @@
    "openfda_drug": "2025-03-26",
    "openfda_device": "2026-12-16",
    "who_outbreaks": "2026-12-20",
-   "italy": "2026-12-23"
+   "italy": "2026-12-25"
   },
   "counts": {
    "openfda_drug": 40,
    "openfda_device": 40,
    "who_outbreaks": 20,
-   "italy": 37
+   "italy": 38
   },
   "source_errors": {
    "iss_press": "ReadError: ",
-   "who_outbreaks_analysis": "analisi AI non riuscita: errore API Anthropic: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiJe7exM2MM5329zNCEHm'}"
+   "who_outbreaks_analysis": "analisi AI non riuscita: errore API Anthropic: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiLYYayEhbSxThsPHV8Vj'}",
+   "italy_analysis": "analisi AI non riuscita: errore API Anthropic: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiLYYdSKDTLY99SXp1HNg'}"
   },
-  "alerts_error": "errore API Anthropic: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiJe7hyAf5BaL8FdehZNM'}",
+  "alerts_error": "errore API Anthropic: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiLYYgtBbFG1mWNcAWbHF'}",
   "alerts_discarded": [],
-  "alerts_attempt": "2026-12-23T12:15:37.806730"
+  "alerts_attempt": "2026-12-24T12:23:47.066419"
  },
  "signals": {
-  "generated_at": "2026-12-23T12:15:37.667992",
+  "generated_at": "2026-12-24T12:23:46.927832",
   "who": [
    {
     "title": "Middle East respiratory syndrome (MERS) - China",
@@ -202,6 +203,55 @@
   ],
   "italy": [
    {
+    "title": "RespiVirNet: ultimo rapporto settimanale del 25 dicembre 2026",
+    "date": "2026-12-25",
+    "url": "https://respivirnet.iss.it/pagine/rapportoInflunet.aspx",
+    "source": "ISS – RespiVirNet",
+    "summary": "In questa stagione, la raccolta dei dati avviene attraverso la piattaforma RespiVirNet dell’ISS che è stata appositamente modificata per acquisire dati privi di identificativi personali. Questo comporta alcune limitazioni che riducono in parte la qualità dei dati pur consentendo "
+   },
+   {
+    "title": "Esiti runione Commissione Scientifica e Economica del Farmaco (CSE)",
+    "date": "2026-12-24",
+    "url": "https://www.aifa.gov.it/-/esiti-runione-commissione-scientifica-e-economica-del-farmaco-cse-24",
+    "source": "AIFA – Notizie",
+    "summary": "L'Agenzia Italiana del Farmaco rende disponibile gli esiti dei lavori della riunione della Commissione Scientifica e Economica (CSE) del 14-18 dicembre 2026."
+   },
+   {
+    "title": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
+    "date": "2026-12-23",
+    "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06476/SG",
+    "source": "Gazzetta Ufficiale",
+    "summary": "Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di ezetimibe e atorvastatina, «Ezetimibe e Atorvastatina DOC Generici». (26A06476)"
+   },
+   {
+    "title": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
+    "date": "2026-12-23",
+    "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06477/SG",
+    "source": "Gazzetta Ufficiale",
+    "summary": "Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di clopidogrel e acido acetilsalicilico, «Clopidogrel e Acido acetilsalicilico EG». (26A06477)"
+   },
+   {
+    "title": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
+    "date": "2026-12-23",
+    "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06478/SG",
+    "source": "Gazzetta Ufficiale",
+    "summary": "Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di acido tioctico, «Oppotic» (26A06478)"
+   },
+   {
+    "title": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
+    "date": "2026-12-23",
+    "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06479/SG",
+    "source": "Gazzetta Ufficiale",
+    "summary": "Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di raltegravir, «Raltegravir Reddy». (26A06479)"
+   },
+   {
+    "title": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
+    "date": "2026-12-23",
+    "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06621/SG",
+    "source": "Gazzetta Ufficiale",
+    "summary": "Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di misoprostolo, «Gyxiny». (26A06621)"
+   },
+   {
     "title": "Aggiornamento dell’elenco dei farmaci innovativi al 30 novembre 2026",
     "date": "2026-12-23",
     "url": "https://www.aifa.gov.it/-/aggiornamento-elenco-farmaci-innovativi-al-30-novembre-2026",
@@ -209,46 +259,11 @@
     "summary": "L'AIFA pubblica l'elenco aggiornato dei medicinali che, a giudizio della Commissione Scientifica ed Economica, possiedono il requisito di innovatività terapeutica."
    },
    {
-    "title": "Determina procedimento di retrocessione - primo semestre 2026",
+    "title": "Determina procedimento di retrocessione - 1° semestre 2026",
     "date": "2026-12-23",
     "url": "https://www.aifa.gov.it/-/determina-procedimento-di-retrocessione-primo-semestre-2026",
     "source": "AIFA – Notizie",
     "summary": "Si comunica che è stata adottata la Determina AIFA n. 79 del 22 dicembre 2026, recante «Procedimento di retrocessione – I semestre 2026», che acquisterà efficacia il giorno successivo alla pubblicazione del relativo avviso nella Gazzetta Ufficiale della Repubblica Italiana."
-   },
-   {
-    "title": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-    "date": "2026-12-22",
-    "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/22/26A06473/SG",
-    "source": "Gazzetta Ufficiale",
-    "summary": "Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di nilotinib, «Nilotinib Olpha» (26A06473)"
-   },
-   {
-    "title": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-    "date": "2026-12-22",
-    "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/22/26A06611/SG",
-    "source": "Gazzetta Ufficiale",
-    "summary": "Autorizzazione all'importazione parallela del medicinale per uso umano «Fucidin». (26A06611)"
-   },
-   {
-    "title": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-    "date": "2026-12-22",
-    "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/22/26A06612/SG",
-    "source": "Gazzetta Ufficiale",
-    "summary": "Autorizzazione all'importazione parallela del medicinale per uso umano «Buscopan». (26A06612)"
-   },
-   {
-    "title": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-    "date": "2026-12-22",
-    "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/22/26A06613/SG",
-    "source": "Gazzetta Ufficiale",
-    "summary": "Autorizzazione all'importazione parallela del medicinale per uso umano «Dymista». (26A06613)"
-   },
-   {
-    "title": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-    "date": "2026-12-22",
-    "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/22/26A06614/SG",
-    "source": "Gazzetta Ufficiale",
-    "summary": "Autorizzazione all'importazione parallela del medicinale per uso umano «Fucidin». (26A06614)"
    },
    {
     "title": "Esito avviso per il conferimento di incarichi di fascia retributiva S1 e S2/S3, diversi dalla struttura complessa, ai dirigenti sanitari dell’AIFA",
@@ -277,20 +292,6 @@
     "url": "https://www.aifa.gov.it/-/pubblicato-il-joint-clinical-assessment-europeo-di-daraxonrasib-per-il-trattamento-del-carcinoma-pancreatico-metastatico",
     "source": "AIFA – Notizie",
     "summary": "Il report di valutazione clinica congiunta, approvato dal Gruppo di coordinamento degli Stati membri sull'HTA, rappresenta un ulteriore risultato nell'attuazione del Regolamento europeo sulla valutazione delle tecnologie sanitarie."
-   },
-   {
-    "title": "Chiusura Registro di monitoraggio VENCLYXTO",
-    "date": "2026-12-18",
-    "url": "https://www.aifa.gov.it/-/chiusura-registro-di-monitoraggio-venclyxto",
-    "source": "AIFA – Notizie",
-    "summary": "Si informano gli utenti dei Registri dei Farmaci sottoposti a Monitoraggio che, a partire dal 18/12/2026, termina il monitoraggio del Registro VENCLYXTO per specifiche indicazioni terapeutiche."
-   },
-   {
-    "title": "RespiVirNet: ultimo rapporto settimanale del 18 dicembre 2026",
-    "date": "2026-12-18",
-    "url": "https://respivirnet.iss.it/pagine/rapportoInflunet.aspx",
-    "source": "ISS – RespiVirNet",
-    "summary": "In questa stagione, la raccolta dei dati avviene attraverso la piattaforma RespiVirNet dell’ISS che è stata appositamente modificata per acquisire dati privi di identificativi personali. Questo comporta alcune limitazioni che riducono in parte la qualità dei dati pur consentendo "
    },
    {
     "title": "Il CdA AIFA approva la rimborsabilità di tre farmaci orfani, due equivalenti e nuove estensioni di indicazione terapeutica in oncologia e in diverse aree specialistiche",
@@ -421,7 +422,7 @@
    "description": "Azienda farmaceutica con recall in Italia/UE. Prodotto: Dr. Berne's Organic Castor Oil Eye Drops, Net WT 30 mL/1 fl oz bottle, Distributed by: Dr. Berne's Whole Health Products",
    "risk_score": 42,
    "created_at": "2026-10-06T06:32:01.597560",
-   "updated_at": "2026-12-23T12:15:36.379677",
+   "updated_at": "2026-12-24T12:23:44.662924",
    "risk_basis": "Richiamo FDA D-0037-2024 di classe I del 11/10/2023"
   },
   {
@@ -433,7 +434,7 @@
    "description": "Azienda farmaceutica con recall in Italia/UE. Prodotto: Vy&Tea (Vietnamese Labeling with a green leaf and a bird underneath) 15/KLT 45.0G (15 tea sachets per box), Manufactured",
    "risk_score": 42,
    "created_at": "2026-10-06T06:32:01.597560",
-   "updated_at": "2026-12-23T12:15:36.379677",
+   "updated_at": "2026-12-24T12:23:44.662924",
    "risk_basis": "Richiamo FDA D-0749-2021 di classe I del 11/08/2021"
   },
   {
@@ -505,7 +506,7 @@
    "description": "Azienda farmaceutica con recall in Italia/UE. Prodotto: Neupogen (filgrastim) For Injection, 300mcg/1 mL, 1 mL Single Dose Vials, Rx Only, For Subcutaneous or Intravenous Use O",
    "risk_score": 28,
    "created_at": "2026-10-06T06:32:01.597560",
-   "updated_at": "2026-12-23T12:15:36.379677",
+   "updated_at": "2026-12-24T12:23:44.662924",
    "risk_basis": "Richiamo FDA D-0285-2025 di classe II del 26/03/2025"
   },
   {
@@ -517,7 +518,7 @@
    "description": "Azienda farmaceutica con recall in Italia/UE. Prodotto: Humanrace Suncare, Ozone Face Protection Daily Moisturizer, Broad Spectrum Sunscreen SPF 30, packaged as a 53mL (1.8 fl ",
    "risk_score": 28,
    "created_at": "2026-10-06T06:32:01.597560",
-   "updated_at": "2026-12-23T12:15:36.379677",
+   "updated_at": "2026-12-24T12:23:44.662924",
    "risk_basis": "Richiamo FDA D-1175-2023 di classe II del 27/09/2023"
   },
   {
@@ -529,7 +530,7 @@
    "description": "Azienda farmaceutica con recall in Italia/UE. Prodotto: Edema Off, Distributed by Herbal Doctor Remedies Alhambra, CA 91801-7081 USA, 1(800) 600-0808",
    "risk_score": 28,
    "created_at": "2026-10-06T06:32:01.597560",
-   "updated_at": "2026-12-23T12:15:36.379677",
+   "updated_at": "2026-12-24T12:23:44.662924",
    "risk_basis": "Richiamo FDA D-1122-2020 di classe II del 15/04/2020"
   },
   {
@@ -580,7 +581,7 @@
    "description": "Azienda dispositivi medici con recall in Italia/UE. Prodotto: EPIQ Ultrasound Systems, REF: 795200, 795201, 795204, 795205, 795206, 795231, 795232, 795234, 795236, 795237, 795239, 79",
    "risk_score": 55,
    "created_at": "2026-10-06T06:32:01.598135",
-   "updated_at": "2026-12-23T12:15:36.473252",
+   "updated_at": "2026-12-24T12:23:44.930435",
    "risk_basis": "Richiamo FDA Z-3249-2026 di classe II del 30/09/2026"
   },
   {
@@ -616,7 +617,7 @@
    "description": "Azienda dispositivi medici con recall in Italia/UE. Prodotto: ROTAFLOW Centrifugal Pump System;  RotaFlow English EU-Plug ICU;  Model Number: 701051696;  Software Version: 1.4 (RotaF",
    "risk_score": 55,
    "created_at": "2026-10-06T06:32:01.598135",
-   "updated_at": "2026-12-23T12:15:36.473252",
+   "updated_at": "2026-12-24T12:23:44.930435",
    "risk_basis": "Richiamo FDA Z-0545-2027 di classe II del 02/12/2026"
   },
   {
@@ -694,7 +695,7 @@
    "description": "Azienda farmaceutica con recall in Italia/UE. Prodotto: Cystaran (cysteamine ophthalmic solution) 0.44%, For Ophthalmic Use Only, 15 mL bottle, Sterile, Rx Only,  Manufactured ",
    "risk_score": 12,
    "created_at": "2026-10-06T06:32:01.597560",
-   "updated_at": "2026-12-23T12:15:36.379677",
+   "updated_at": "2026-12-24T12:23:44.662924",
    "risk_basis": "Richiamo FDA D-0034-2021 di classe III del 21/10/2020"
   },
   {
@@ -2589,7 +2590,7 @@
    "description": "Azienda dispositivi medici con recall in Italia/UE. Prodotto: DxC 500i Clinical Analyzer Modules    DxC 500 AU Module w/ISE, DxC 500i  Part No. C63522    DxC 500 AU Module, DxC 500i ",
    "risk_score": 55,
    "created_at": "2026-10-31T10:54:31.124117",
-   "updated_at": "2026-12-23T12:15:36.473252",
+   "updated_at": "2026-12-24T12:23:44.930435",
    "risk_basis": "Richiamo FDA Z-0160-2027 di classe II del 21/10/2026"
   },
   {
@@ -3637,7 +3638,7 @@
    "description": "Azienda dispositivi medici con recall in Italia/UE. Prodotto: Philips Azurion systems. Containing the below descriptions and corresponding Model Numbers.     1. Azurion 3 M12, Model ",
    "risk_score": 55,
    "created_at": "2026-11-10T13:27:24.020926",
-   "updated_at": "2026-12-23T12:15:36.473252",
+   "updated_at": "2026-12-24T12:23:44.930435",
    "risk_basis": "Richiamo FDA Z-0294-2027 di classe II del 04/11/2026"
   },
   {
@@ -4407,8 +4408,8 @@
    "region": "United States",
    "description": "Azienda dispositivi medici con recall in Italia/UE. Prodotto: Generic Name: TREOÂ¿  Generic Name: TREOÂ¿ Abdominal Stent-Graft System  Software Version: N/A  Product Description: Mod",
    "risk_score": 55,
-   "created_at": "2026-12-23T12:15:36.473252",
-   "updated_at": "2026-12-23T12:15:36.473252",
+   "created_at": "2026-12-24T12:23:44.930435",
+   "updated_at": "2026-12-24T12:23:44.930435",
    "risk_basis": "Richiamo FDA Z-0611-2027 di classe II del 16/12/2026"
   },
   {
@@ -4419,8 +4420,8 @@
    "region": "Germany",
    "description": "Azienda dispositivi medici con recall in Italia/UE. Prodotto: Endo Model Knee Fusion Nail SK, Knee Fusion Nail, Coupling Component, right, UHMWPE, CoCrMo modular, V02, L= 68 mm, Tape",
    "risk_score": 55,
-   "created_at": "2026-12-23T12:15:36.473252",
-   "updated_at": "2026-12-23T12:15:36.473252",
+   "created_at": "2026-12-24T12:23:44.930435",
+   "updated_at": "2026-12-24T12:23:44.930435",
    "risk_basis": "Richiamo FDA Z-0621-2027 di classe II del 16/12/2026"
   },
   {
@@ -4431,8 +4432,8 @@
    "region": "United States",
    "description": "Azienda dispositivi medici con recall in Italia/UE. Prodotto: Vercise DBS Systems Model DB-7164  Vercise\" Neural Navigator 5 Software Programming Manual  92736306-09, Revision A  927",
    "risk_score": 55,
-   "created_at": "2026-12-23T12:15:36.473252",
-   "updated_at": "2026-12-23T12:15:36.473252",
+   "created_at": "2026-12-24T12:23:44.930435",
+   "updated_at": "2026-12-24T12:23:44.930435",
    "risk_basis": "Richiamo FDA Z-0599-2027 di classe II del 16/12/2026"
   },
   {
@@ -4443,8 +4444,8 @@
    "region": "United States",
    "description": "Azienda dispositivi medici con recall in Italia/UE. Prodotto: ButterflyBVM Single-Use Bag-Valve-Mask Resuscitator     (Correction-continued use with Pre-Use Test)    ButterflyBVM, RE",
    "risk_score": 85,
-   "created_at": "2026-12-23T12:15:36.473252",
-   "updated_at": "2026-12-23T12:15:36.473252",
+   "created_at": "2026-12-24T12:23:44.930435",
+   "updated_at": "2026-12-24T12:23:44.930435",
    "risk_basis": "Richiamo FDA Z-0529-2027 di classe I del 09/12/2026"
   },
   {
@@ -4455,8 +4456,8 @@
    "region": "United States",
    "description": "Azienda dispositivi medici con recall in Italia/UE. Prodotto: Cardiosave Rescue IABP. Product Code: 0998-00-0800-83.",
    "risk_score": 85,
-   "created_at": "2026-12-23T12:15:36.473252",
-   "updated_at": "2026-12-23T12:15:36.473252",
+   "created_at": "2026-12-24T12:23:44.930435",
+   "updated_at": "2026-12-24T12:23:44.930435",
    "risk_basis": "Richiamo FDA Z-0497-2027 di classe I del 09/12/2026"
   },
   {
@@ -4467,8 +4468,8 @@
    "region": "Ireland",
    "description": "Azienda dispositivi medici con recall in Italia/UE. Prodotto: Aerogen CNTS 60 mL Syringe Pouched - Pack of 5   Nebulizer (Direct Patient Interface)    Model No. AG-AS3085",
    "risk_score": 55,
-   "created_at": "2026-12-23T12:15:36.473252",
-   "updated_at": "2026-12-23T12:15:36.473252",
+   "created_at": "2026-12-24T12:23:44.930435",
+   "updated_at": "2026-12-24T12:23:44.930435",
    "risk_basis": "Richiamo FDA Z-0593-2027 di classe II del 09/12/2026"
   },
   {
@@ -4479,8 +4480,8 @@
    "region": "United States",
    "description": "Azienda dispositivi medici con recall in Italia/UE. Prodotto: Beaver Mini-Blade  REF: BEAVER6900",
    "risk_score": 55,
-   "created_at": "2026-12-23T12:15:36.473252",
-   "updated_at": "2026-12-23T12:15:36.473252",
+   "created_at": "2026-12-24T12:23:44.930435",
+   "updated_at": "2026-12-24T12:23:44.930435",
    "risk_basis": "Richiamo FDA Z-0588-2027 di classe II del 09/12/2026"
   },
   {
@@ -4491,8 +4492,8 @@
    "region": "Singapore",
    "description": "Azienda dispositivi medici con recall in Italia/UE. Prodotto: Generic Name: Artisan Link Pro Special Staining System  Generic Name: Artisan Link Pro  Model/Catalog Number: AR31030  S",
    "risk_score": 55,
-   "created_at": "2026-12-23T12:15:36.473252",
-   "updated_at": "2026-12-23T12:15:36.473252",
+   "created_at": "2026-12-24T12:23:44.930435",
+   "updated_at": "2026-12-24T12:23:44.930435",
    "risk_basis": "Richiamo FDA Z-0563-2027 di classe II del 09/12/2026"
   },
   {
@@ -4503,8 +4504,8 @@
    "region": "Canada",
    "description": "Azienda dispositivi medici con recall in Italia/UE. Prodotto: Ambra PACS (InteleShare)  System, Image Processing, Radiological",
    "risk_score": 55,
-   "created_at": "2026-12-23T12:15:36.473252",
-   "updated_at": "2026-12-23T12:15:36.473252",
+   "created_at": "2026-12-24T12:23:44.930435",
+   "updated_at": "2026-12-24T12:23:44.930435",
    "risk_basis": "Richiamo FDA Z-0527-2027 di classe II del 02/12/2026"
   },
   {
@@ -4515,8 +4516,8 @@
    "region": "United States",
    "description": "Azienda dispositivi medici con recall in Italia/UE. Prodotto: Lingo Biosensor App  Model/Catalog Number: 78783-01 UDI-DI code:  00357599849009 Software versions: Versions 1.6.0 throu",
    "risk_score": 85,
-   "created_at": "2026-12-23T12:15:36.473252",
-   "updated_at": "2026-12-23T12:15:36.473252",
+   "created_at": "2026-12-24T12:23:44.930435",
+   "updated_at": "2026-12-24T12:23:44.930435",
    "risk_basis": "Richiamo FDA Z-0537-2027 di classe I del 02/12/2026"
   },
   {
@@ -4527,8 +4528,8 @@
    "region": "Switzerland",
    "description": "Azienda dispositivi medici con recall in Italia/UE. Prodotto: FlexLab X;  Model/Version: FXX;  Component (Description): 1. MEE0074 (Power Cable End Plug at the Automation Track Head,",
    "risk_score": 55,
-   "created_at": "2026-12-23T12:15:36.473252",
-   "updated_at": "2026-12-23T12:15:36.473252",
+   "created_at": "2026-12-24T12:23:44.930435",
+   "updated_at": "2026-12-24T12:23:44.930435",
    "risk_basis": "Richiamo FDA Z-0550-2027 di classe II del 02/12/2026"
   },
   {
@@ -4539,8 +4540,8 @@
    "region": "United States",
    "description": "Azienda dispositivi medici con recall in Italia/UE. Prodotto: Generic Name: ESENTA  Generic Name: Stomahesive Paste  Model/Catalog Number: 183910  Software Version: N/A  Product Desc",
    "risk_score": 55,
-   "created_at": "2026-12-23T12:15:36.473252",
-   "updated_at": "2026-12-23T12:15:36.473252",
+   "created_at": "2026-12-24T12:23:44.930435",
+   "updated_at": "2026-12-24T12:23:44.930435",
    "risk_basis": "Richiamo FDA Z-0553-2027 di classe II del 02/12/2026"
   },
   {
@@ -4551,8 +4552,8 @@
    "region": "United States",
    "description": "Azienda dispositivi medici con recall in Italia/UE. Prodotto: i-STAT hs-TnI cartridge;  List Number: 09P81-25;",
    "risk_score": 55,
-   "created_at": "2026-12-23T12:15:36.473252",
-   "updated_at": "2026-12-23T12:15:36.473252",
+   "created_at": "2026-12-24T12:23:44.930435",
+   "updated_at": "2026-12-24T12:23:44.930435",
    "risk_basis": "Richiamo FDA Z-0504-2027 di classe II del 02/12/2026"
   },
   {
@@ -4563,8 +4564,8 @@
    "region": "United States",
    "description": "Azienda dispositivi medici con recall in Italia/UE. Prodotto: SIGNA Artist    SIGNA Artist Evo",
    "risk_score": 55,
-   "created_at": "2026-12-23T12:15:36.473252",
-   "updated_at": "2026-12-23T12:15:36.473252",
+   "created_at": "2026-12-24T12:23:44.930435",
+   "updated_at": "2026-12-24T12:23:44.930435",
    "risk_basis": "Richiamo FDA Z-0448-2027 di classe II del 25/11/2026"
   },
   {
@@ -4575,8 +4576,8 @@
    "region": "United States",
    "description": "Azienda dispositivi medici con recall in Italia/UE. Prodotto: ACUSON Orgin ICE Ultrasound Imaging System  REF: 11669400",
    "risk_score": 55,
-   "created_at": "2026-12-23T12:15:36.473252",
-   "updated_at": "2026-12-23T12:15:36.473252",
+   "created_at": "2026-12-24T12:23:44.930435",
+   "updated_at": "2026-12-24T12:23:44.930435",
    "risk_basis": "Richiamo FDA Z-0393-2027 di classe II del 18/11/2026"
   },
   {
@@ -4587,8 +4588,8 @@
    "region": "United States",
    "description": "Azienda dispositivi medici con recall in Italia/UE. Prodotto: OCS Liver System for organ transport   OCS Solution Delivery Cassettes   Model/Catalog Number: 1467     Product Descript",
    "risk_score": 55,
-   "created_at": "2026-12-23T12:15:36.473252",
-   "updated_at": "2026-12-23T12:15:36.473252",
+   "created_at": "2026-12-24T12:23:44.930435",
+   "updated_at": "2026-12-24T12:23:44.930435",
    "risk_basis": "Richiamo FDA Z-0391-2027 di classe II del 18/11/2026"
   }
  ],
@@ -23316,7 +23317,7 @@
    "risk_score": 55,
    "source_doc": "Z-0614-2027",
    "date": "2026-12-16",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Chaska",
@@ -23353,7 +23354,7 @@
    "risk_score": 55,
    "source_doc": "Z-0614-2027",
    "date": "2026-12-16",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Chaska",
@@ -23390,7 +23391,7 @@
    "risk_score": 55,
    "source_doc": "Z-0611-2027",
    "date": "2026-12-16",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Sunrise",
@@ -23427,7 +23428,7 @@
    "risk_score": 55,
    "source_doc": "Z-0611-2027",
    "date": "2026-12-16",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Sunrise",
@@ -23464,7 +23465,7 @@
    "risk_score": 55,
    "source_doc": "Z-0615-2027",
    "date": "2026-12-16",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Chaska",
@@ -23501,7 +23502,7 @@
    "risk_score": 55,
    "source_doc": "Z-0615-2027",
    "date": "2026-12-16",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Chaska",
@@ -23538,7 +23539,7 @@
    "risk_score": 55,
    "source_doc": "Z-0613-2027",
    "date": "2026-12-16",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Sunrise",
@@ -23575,7 +23576,7 @@
    "risk_score": 55,
    "source_doc": "Z-0613-2027",
    "date": "2026-12-16",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Sunrise",
@@ -23612,7 +23613,7 @@
    "risk_score": 55,
    "source_doc": "Z-0621-2027",
    "date": "2026-12-16",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Norderstedt",
@@ -23649,7 +23650,7 @@
    "risk_score": 55,
    "source_doc": "Z-0621-2027",
    "date": "2026-12-16",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Norderstedt",
@@ -23686,7 +23687,7 @@
    "risk_score": 55,
    "source_doc": "Z-0599-2027",
    "date": "2026-12-16",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Valencia",
@@ -23723,7 +23724,7 @@
    "risk_score": 55,
    "source_doc": "Z-0599-2027",
    "date": "2026-12-16",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Valencia",
@@ -23760,7 +23761,7 @@
    "risk_score": 55,
    "source_doc": "Z-0612-2027",
    "date": "2026-12-16",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Sunrise",
@@ -23797,7 +23798,7 @@
    "risk_score": 55,
    "source_doc": "Z-0612-2027",
    "date": "2026-12-16",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Sunrise",
@@ -23834,7 +23835,7 @@
    "risk_score": 85,
    "source_doc": "Z-0529-2027",
    "date": "2026-12-09",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Indianapolis",
@@ -23870,7 +23871,7 @@
    "risk_score": 85,
    "source_doc": "Z-0497-2027",
    "date": "2026-12-09",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Mahwah",
@@ -23906,7 +23907,7 @@
    "risk_score": 85,
    "source_doc": "Z-0497-2027",
    "date": "2026-12-09",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Mahwah",
@@ -23942,7 +23943,7 @@
    "risk_score": 55,
    "source_doc": "Z-0593-2027",
    "date": "2026-12-09",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Galway",
@@ -23978,7 +23979,7 @@
    "risk_score": 85,
    "source_doc": "Z-0528-2027",
    "date": "2026-12-09",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Indianapolis",
@@ -24014,7 +24015,7 @@
    "risk_score": 55,
    "source_doc": "Z-0588-2027",
    "date": "2026-12-09",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Waltham",
@@ -24050,7 +24051,7 @@
    "risk_score": 55,
    "source_doc": "Z-0585-2027",
    "date": "2026-12-09",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Waltham",
@@ -24086,7 +24087,7 @@
    "risk_score": 55,
    "source_doc": "Z-0586-2027",
    "date": "2026-12-09",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Waltham",
@@ -24122,7 +24123,7 @@
    "risk_score": 55,
    "source_doc": "Z-0563-2027",
    "date": "2026-12-09",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Singapore",
@@ -24158,7 +24159,7 @@
    "risk_score": 55,
    "source_doc": "Z-0563-2027",
    "date": "2026-12-09",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Singapore",
@@ -24194,7 +24195,7 @@
    "risk_score": 55,
    "source_doc": "Z-0564-2027",
    "date": "2026-12-09",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Singapore",
@@ -24230,7 +24231,7 @@
    "risk_score": 55,
    "source_doc": "Z-0564-2027",
    "date": "2026-12-09",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Singapore",
@@ -24266,7 +24267,7 @@
    "risk_score": 55,
    "source_doc": "Z-0584-2027",
    "date": "2026-12-09",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Waltham",
@@ -24302,7 +24303,7 @@
    "risk_score": 85,
    "source_doc": "Z-0496-2027",
    "date": "2026-12-09",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Mahwah",
@@ -24338,7 +24339,7 @@
    "risk_score": 85,
    "source_doc": "Z-0496-2027",
    "date": "2026-12-09",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Mahwah",
@@ -24374,7 +24375,7 @@
    "risk_score": 55,
    "source_doc": "Z-0587-2027",
    "date": "2026-12-09",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Waltham",
@@ -24410,7 +24411,7 @@
    "risk_score": 55,
    "source_doc": "Z-0565-2027",
    "date": "2026-12-09",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Singapore",
@@ -24446,7 +24447,7 @@
    "risk_score": 55,
    "source_doc": "Z-0565-2027",
    "date": "2026-12-09",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Singapore",
@@ -24482,7 +24483,7 @@
    "risk_score": 55,
    "source_doc": "Z-0589-2027",
    "date": "2026-12-09",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Waltham",
@@ -24518,7 +24519,7 @@
    "risk_score": 55,
    "source_doc": "Z-0527-2027",
    "date": "2026-12-02",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Montreal",
@@ -24555,7 +24556,7 @@
    "risk_score": 55,
    "source_doc": "Z-0527-2027",
    "date": "2026-12-02",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Montreal",
@@ -24592,7 +24593,7 @@
    "risk_score": 55,
    "source_doc": "Z-0545-2027",
    "date": "2026-12-02",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Rastatt",
@@ -24629,7 +24630,7 @@
    "risk_score": 55,
    "source_doc": "Z-0545-2027",
    "date": "2026-12-02",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Rastatt",
@@ -24666,7 +24667,7 @@
    "risk_score": 85,
    "source_doc": "Z-0537-2027",
    "date": "2026-12-02",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Alameda",
@@ -24703,7 +24704,7 @@
    "risk_score": 85,
    "source_doc": "Z-0537-2027",
    "date": "2026-12-02",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Alameda",
@@ -24740,7 +24741,7 @@
    "risk_score": 55,
    "source_doc": "Z-0544-2027",
    "date": "2026-12-02",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Rastatt",
@@ -24777,7 +24778,7 @@
    "risk_score": 55,
    "source_doc": "Z-0544-2027",
    "date": "2026-12-02",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Rastatt",
@@ -24814,7 +24815,7 @@
    "risk_score": 55,
    "source_doc": "Z-0550-2027",
    "date": "2026-12-02",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Lugano",
@@ -24851,7 +24852,7 @@
    "risk_score": 55,
    "source_doc": "Z-0550-2027",
    "date": "2026-12-02",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Lugano",
@@ -24888,7 +24889,7 @@
    "risk_score": 55,
    "source_doc": "Z-0543-2027",
    "date": "2026-12-02",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Rastatt",
@@ -24925,7 +24926,7 @@
    "risk_score": 55,
    "source_doc": "Z-0543-2027",
    "date": "2026-12-02",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Rastatt",
@@ -24962,7 +24963,7 @@
    "risk_score": 55,
    "source_doc": "Z-0553-2027",
    "date": "2026-12-02",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Greensboro",
@@ -24999,7 +25000,7 @@
    "risk_score": 55,
    "source_doc": "Z-0553-2027",
    "date": "2026-12-02",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Greensboro",
@@ -25036,7 +25037,7 @@
    "risk_score": 55,
    "source_doc": "Z-0504-2027",
    "date": "2026-12-02",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Princeton",
@@ -25073,7 +25074,7 @@
    "risk_score": 55,
    "source_doc": "Z-0504-2027",
    "date": "2026-12-02",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Princeton",
@@ -25110,7 +25111,7 @@
    "risk_score": 85,
    "source_doc": "Z-0538-2027",
    "date": "2026-12-02",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Alameda",
@@ -25147,7 +25148,7 @@
    "risk_score": 85,
    "source_doc": "Z-0538-2027",
    "date": "2026-12-02",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Alameda",
@@ -25184,7 +25185,7 @@
    "risk_score": 55,
    "source_doc": "Z-0542-2027",
    "date": "2026-12-02",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Rastatt",
@@ -25221,7 +25222,7 @@
    "risk_score": 55,
    "source_doc": "Z-0542-2027",
    "date": "2026-12-02",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Rastatt",
@@ -25258,7 +25259,7 @@
    "risk_score": 55,
    "source_doc": "Z-0546-2027",
    "date": "2026-12-02",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Rastatt",
@@ -25295,7 +25296,7 @@
    "risk_score": 55,
    "source_doc": "Z-0546-2027",
    "date": "2026-12-02",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Rastatt",
@@ -25332,7 +25333,7 @@
    "risk_score": 55,
    "source_doc": "Z-0535-2027",
    "date": "2026-12-02",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Hamburg",
@@ -25369,7 +25370,7 @@
    "risk_score": 55,
    "source_doc": "Z-0535-2027",
    "date": "2026-12-02",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Hamburg",
@@ -25406,7 +25407,7 @@
    "risk_score": 85,
    "source_doc": "Z-0536-2027",
    "date": "2026-12-02",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Alameda",
@@ -25443,7 +25444,7 @@
    "risk_score": 85,
    "source_doc": "Z-0536-2027",
    "date": "2026-12-02",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Alameda",
@@ -25480,7 +25481,7 @@
    "risk_score": 55,
    "source_doc": "Z-0482-2027",
    "date": "2026-11-25",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Best",
@@ -25517,7 +25518,7 @@
    "risk_score": 55,
    "source_doc": "Z-0482-2027",
    "date": "2026-11-25",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Best",
@@ -25554,7 +25555,7 @@
    "risk_score": 55,
    "source_doc": "Z-0472-2027",
    "date": "2026-11-25",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Brea",
@@ -25591,7 +25592,7 @@
    "risk_score": 55,
    "source_doc": "Z-0472-2027",
    "date": "2026-11-25",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Brea",
@@ -25628,7 +25629,7 @@
    "risk_score": 55,
    "source_doc": "Z-0473-2027",
    "date": "2026-11-25",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Bothell",
@@ -25665,7 +25666,7 @@
    "risk_score": 55,
    "source_doc": "Z-0448-2027",
    "date": "2026-11-25",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Florence",
@@ -25702,7 +25703,7 @@
    "risk_score": 55,
    "source_doc": "Z-0448-2027",
    "date": "2026-11-25",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Florence",
@@ -25739,7 +25740,7 @@
    "risk_score": 55,
    "source_doc": "Z-0393-2027",
    "date": "2026-11-18",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Issaquah",
@@ -25776,7 +25777,7 @@
    "risk_score": 55,
    "source_doc": "Z-0393-2027",
    "date": "2026-11-18",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Issaquah",
@@ -25813,7 +25814,7 @@
    "risk_score": 55,
    "source_doc": "Z-0391-2027",
    "date": "2026-11-18",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Andover",
@@ -25850,7 +25851,7 @@
    "risk_score": 55,
    "source_doc": "Z-0391-2027",
    "date": "2026-11-18",
-   "created_at": "2026-12-23T12:15:36.664073",
+   "created_at": "2026-12-24T12:23:45.138475",
    "record": {
     "status": "Ongoing",
     "city": "Andover",
